@@ -1,0 +1,641 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>三阳开泰 · 2027丁未羊年新春习俗绘卷</title>
+<link href="https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=Noto+Serif+SC:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg1:#4e070b;--bg2:#7d1118;--acc:#c91f1f;--gold:#f5c542;--goldL:#ffe999;--ivory:#fff6e6;--ink:#3c1710;--inkS:#6e3c30;--shadow:0 20px 50px rgba(30,2,4,.46)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"Noto Serif SC","Songti SC",Georgia,serif;color:var(--ivory);background:radial-gradient(circle at 18% 12%,rgba(245,197,66,.16),transparent 34%),radial-gradient(circle at 82% 18%,var(--glow,rgba(229,67,46,.38)),transparent 42%),linear-gradient(155deg,var(--bg1),var(--bg2) 50%,#3c0508);min-height:100vh;overflow-x:hidden;transition:background .7s ease}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.1;background-image:url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23f5c542' stroke-width='1.1'%3E%3Cpath d='M0 50 Q25 25 50 50 T100 50'/%3E%3Ccircle cx='50' cy='50' r='8' stroke-dasharray='3 3'/%3E%3C/g%3E%3C/svg%3E")}
+#fx{position:fixed;inset:0;pointer-events:none;z-index:5}
+.wrap{position:relative;z-index:10;max-width:1200px;margin:0 auto;padding:0 16px 56px}
+.lantern{position:fixed;top:-6px;z-index:12;pointer-events:none;transform-origin:top center;animation:sway 4.8s ease-in-out infinite;filter:drop-shadow(0 10px 16px rgba(0,0,0,.35))}
+.lantern.l{left:18px}.lantern.r{right:18px;animation-delay:-2.2s}
+@keyframes sway{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+@media(max-width:860px){.lantern{display:none}}
+.top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:16px 0 8px}
+.brand{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:rgba(255,246,230,.1);border:1px solid rgba(245,197,66,.45);font-size:13px;color:var(--goldL)}
+.seal{width:24px;height:24px;border-radius:5px;background:#c91f1f;border:1px solid var(--gold);display:grid;place-items:center;font-family:"Ma Shan Zheng",serif;color:var(--goldL)}
+.tools{display:flex;gap:7px;flex-wrap:wrap}
+.chip{cursor:pointer;border:1px solid rgba(245,197,66,.55);background:linear-gradient(135deg,#9f161c,#630a0e);color:var(--goldL);padding:7px 12px;border-radius:999px;font-family:inherit;font-size:12.5px;font-weight:700;display:inline-flex;align-items:center;gap:5px;transition:.2s}
+.chip:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(245,197,66,.26)}
+.chip.gold{background:linear-gradient(135deg,#ffe285,#d49217);color:#46120c;border-color:#fff3bf}
+.chip.on{background:linear-gradient(135deg,#f5c542,#c98c12);color:#46120c}
+.hero{display:grid;grid-template-columns:1.25fr .75fr;align-items:center;gap:24px;padding:24px 30px;margin:12px 0 22px;border-radius:24px;background:radial-gradient(circle at 80% 50%,rgba(245,197,66,.2),transparent 52%),linear-gradient(125deg,rgba(155,22,26,.92),rgba(88,8,12,.95));border:2px solid rgba(245,197,66,.55);box-shadow:var(--shadow);position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;width:62px;height:62px;border:2px solid rgba(245,197,66,.55);pointer-events:none}
+.hero::before{top:10px;left:10px;border-right:0;border-bottom:0;border-radius:12px 0 0 0}
+.hero::after{bottom:10px;right:10px;border-left:0;border-top:0;border-radius:0 0 12px 0}
+.hbadge{display:inline-block;padding:4px 13px;border-radius:999px;background:rgba(245,197,66,.16);border:1px solid rgba(245,197,66,.5);color:var(--goldL);font-size:12px;margin-bottom:10px}
+.hero h1{font-family:"Ma Shan Zheng",serif;font-size:clamp(2.2rem,4.6vw,3.6rem);font-weight:400;background:linear-gradient(180deg,#fff6d2,#f5c542 60%,#d68d16);-webkit-background-clip:text;background-clip:text;color:transparent;letter-spacing:3px;margin-bottom:10px}
+html[lang="en"] .hero h1{font-family:"Noto Serif SC",Georgia,serif;font-weight:900;font-size:clamp(1.8rem,3.6vw,2.8rem);letter-spacing:.5px}
+.hsub{font-size:14.5px;line-height:1.72;color:rgba(255,246,230,.9);margin-bottom:16px;max-width:580px}
+.stats{display:flex;flex-wrap:wrap;gap:12px}
+.cdbox,.pbox{padding:10px 15px;border-radius:15px;background:rgba(42,4,8,.55);border:1px solid rgba(245,197,66,.44)}
+.cdbox{display:flex;align-items:center;gap:12px;cursor:pointer}
+.cdlbl{font-size:11.5px;color:var(--goldL);line-height:1.35}
+.cdnums{display:flex;gap:7px}.cdu{text-align:center;min-width:34px}
+.cdu strong{display:block;font-size:20px;color:#ffe999;font-variant-numeric:tabular-nums}.cdu span{font-size:10px;opacity:.8}
+.pbox{flex:1;min-width:175px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.phead{display:flex;justify-content:space-between;font-size:12px;color:var(--goldL)}
+.ptrack{height:8px;border-radius:99px;background:rgba(255,255,255,.14);overflow:hidden}
+.pfill{height:100%;width:0;border-radius:99px;background:linear-gradient(90deg,#ff7e47,#f5c542,#fff1a8);transition:width .4s ease}
+.hart{text-align:center}.hart svg{width:min(235px,100%);animation:flt 4.5s ease-in-out infinite;filter:drop-shadow(0 14px 24px rgba(0,0,0,.35))}
+@keyframes flt{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+.htip{font-size:11.5px;color:var(--goldL);margin-top:4px;opacity:.88}
+.rowhead{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-bottom:8px}
+.stitle{font-size:17.5px;color:var(--goldL);display:flex;align-items:center;gap:9px;letter-spacing:1px}
+.stitle::before{content:"";width:9px;height:9px;background:var(--gold);transform:rotate(45deg);box-shadow:0 0 8px var(--gold)}
+.arrows{display:flex;align-items:center;gap:7px}
+.abtn{width:32px;height:32px;border-radius:50%;border:1px solid rgba(245,197,66,.55);background:rgba(90,12,16,.8);color:var(--goldL);cursor:pointer;font-size:16px}
+.abtn:hover{background:var(--gold);color:#46120c}
+.strip{display:flex;gap:9px;overflow-x:auto;padding:10px 4px 12px;margin-bottom:18px;scrollbar-width:thin;scrollbar-color:rgba(245,197,66,.55) rgba(255,255,255,.08)}
+.dtab{flex:0 0 auto;min-width:100px;padding:10px;border-radius:15px;border:1px solid rgba(245,197,66,.32);background:linear-gradient(180deg,rgba(120,18,22,.72),rgba(70,8,12,.85));color:var(--ivory);cursor:pointer;text-align:center;position:relative;transition:.2s}
+.dtab:hover{transform:translateY(-3px);border-color:var(--gold)}
+.dtab.act{background:linear-gradient(160deg,var(--tc,#c91f1f),#4f090e);border:2px solid var(--goldL);transform:translateY(-4px);box-shadow:0 10px 20px rgba(0,0,0,.4)}
+.dtab .ln{font-size:14.5px;font-weight:700;display:block;color:#fff3d1}.dtab .sd{font-size:10.5px;opacity:.8;display:block;margin:2px 0 4px}
+.dtab .cs{font-size:10.5px;padding:2px 7px;border-radius:99px;background:rgba(245,197,66,.18);color:var(--goldL);display:inline-block}
+.tdot{position:absolute;top:-6px;left:-4px;padding:1px 6px;border-radius:99px;background:#1f9d73;color:#fff;font-size:9.5px;font-weight:700;border:1px solid #e6fff5}
+.sdot{position:absolute;top:-6px;right:-4px;width:20px;height:20px;border-radius:50%;background:#d91c1c;border:1.5px solid var(--goldL);color:var(--goldL);font-family:"Ma Shan Zheng",serif;font-size:12px;display:grid;place-items:center}
+.stage{background:linear-gradient(155deg,#fffdf7,#fff2db);color:var(--ink);border-radius:26px;border:3px solid var(--gold);box-shadow:var(--shadow);padding:26px;display:grid;grid-template-columns:.86fr 1.14fr;gap:24px;position:relative;overflow:hidden}
+.ribbon{position:absolute;top:0;left:0;right:0;height:7px;background:linear-gradient(90deg,var(--acc),var(--gold),var(--acc))}
+.vis{border-radius:20px;padding:18px;background:radial-gradient(circle at 50% 42%,rgba(255,236,173,.3),transparent 62%),linear-gradient(160deg,var(--sc,#b91c1c),#3d090e);border:2px solid rgba(212,154,42,.72);display:flex;flex-direction:column;justify-content:space-between;align-items:center;min-height:365px}
+.vtop{align-self:stretch;display:flex;justify-content:space-between;align-items:center;font-size:12px;color:var(--goldL)}
+.cpill{display:inline-flex;align-items:center;gap:5px;padding:2px 9px;border-radius:99px;background:rgba(255,255,255,.15);border:1px solid rgba(255,233,153,.35)}
+.cdot{width:9px;height:9px;border-radius:50%;background:var(--sc,#c91f1f);border:1px solid #fff}
+.svgw{width:100%;max-width:290px;margin:6px auto}.svgw svg{width:100%;display:block;filter:drop-shadow(0 12px 18px rgba(0,0,0,.35))}
+.rhyme{width:100%;text-align:center;padding:9px 12px;border-radius:12px;background:rgba(32,6,8,.46);border:1px solid rgba(245,197,66,.4);color:#fff2c6;font-family:"Ma Shan Zheng",serif;font-size:19px}
+html[lang="en"] .rhyme{font-family:"Noto Serif SC",Georgia,serif;font-style:italic;font-size:14px}
+.info{display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.meta{display:flex;flex-wrap:wrap;align-items:center;gap:9px}
+.mbadge{padding:3px 11px;border-radius:99px;background:var(--sc,#b91c1c);color:#fff6e5;font-size:12.5px;font-weight:700}
+.mdate{font-size:13px;color:var(--inkS);font-weight:700}
+.stitle2{font-family:"Ma Shan Zheng",serif;font-size:clamp(1.85rem,3vw,2.45rem);font-weight:400;color:#7c1313;letter-spacing:2px;line-height:1.18}
+html[lang="en"] .stitle2{font-family:"Noto Serif SC",Georgia,serif;font-weight:900;font-size:clamp(1.4rem,2.3vw,1.9rem);letter-spacing:.2px}
+.sdesc{font-size:14.2px;line-height:1.72;color:#4a2318}
+.rpanel{border-radius:15px;padding:12px 14px;background:linear-gradient(135deg,rgba(245,197,66,.14),rgba(255,255,255,.88));border:1.5px solid rgba(196,128,22,.36)}
+.rhead{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px;margin-bottom:8px;font-size:12.5px;font-weight:700;color:#8f2218}
+.rtabs{display:flex;gap:5px;flex-wrap:wrap}
+.rtab{cursor:pointer;border:1px solid rgba(168,92,22,.35);background:#fff9ed;color:#6e3514;padding:3px 10px;border-radius:99px;font-family:inherit;font-size:11.5px;font-weight:700}
+.rtab.act{background:var(--sc,#b91c1c);border-color:var(--sc,#b91c1c);color:#fff8e8}
+.rbody{display:grid;grid-template-columns:1.15fr .85fr;gap:9px;font-size:12.6px;line-height:1.55}
+.ritem{background:rgba(255,255,255,.76);padding:7px 10px;border-radius:9px;border-left:3px solid var(--sc,#b91c1c)}
+.ritem b{display:block;color:#8c1e16;font-size:11.2px;margin-bottom:2px}
+.igrid{display:grid;grid-template-columns:1fr 1fr;gap:9px}
+.ibox{padding:10px 12px;border-radius:13px;background:rgba(255,255,255,.74);border:1px solid rgba(185,125,20,.25)}
+.ibox h4{font-size:12px;color:#9e241b;margin-bottom:5px}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tg{font-size:11.5px;padding:2px 7px;border-radius:6px;font-weight:700}
+.tg.y{background:#e6f5ee;color:#18644a;border:1px solid #a9dec7}.tg.j{background:#fdecec;color:#a62323;border:1px solid #f5b9b9}
+.ftxt{font-size:12.4px;line-height:1.5}
+.bless{padding:9px 13px;border-radius:12px;background:linear-gradient(90deg,rgba(245,197,66,.22),rgba(229,67,46,.08));border-left:4px solid #c91f1f;font-size:13px;color:#6b1d13}
+.arow{display:flex;flex-wrap:wrap;gap:9px}
+.btnP{flex:1.25;min-width:165px;cursor:pointer;border:0;padding:11px 16px;border-radius:12px;background:linear-gradient(135deg,var(--sc,#d9381e),#7f1014);color:#fff6dc;font-family:inherit;font-size:14px;font-weight:700;box-shadow:0 7px 18px rgba(130,18,18,.3);transition:.18s}
+.btnP:hover{transform:translateY(-2px);filter:brightness(1.08)}
+.btnS{flex:.9;min-width:140px;cursor:pointer;padding:11px 14px;border-radius:12px;border:2px solid #c78d1c;background:#fff8e6;color:#7c3f06;font-family:inherit;font-size:13.5px;font-weight:700}
+.btnS.done{background:linear-gradient(135deg,#1f7a5c,#14543f);border-color:#1f7a5c;color:#fff}
+.low{display:grid;grid-template-columns:1.2fr .8fr;gap:20px;margin-top:22px}
+.card{border-radius:20px;padding:18px 20px;background:rgba(65,8,12,.72);border:1.5px solid rgba(245,197,66,.44)}
+.sgrid{display:grid;grid-template-columns:repeat(8,1fr);gap:8px;margin-top:10px}
+.scell{aspect-ratio:1;border-radius:10px;border:1.5px dashed rgba(245,197,66,.38);background:rgba(255,246,230,.05);color:rgba(255,233,153,.72);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;font-size:10px}
+.scell.on{background:linear-gradient(135deg,#c91f1f,#8f0f13);border:1.5px solid var(--goldL);color:var(--goldL)}
+.scell .ch{font-family:"Ma Shan Zheng",serif;font-size:18px;line-height:1}
+.cbox{display:flex;flex-direction:column;align-items:center;gap:10px;margin-top:10px}
+.chp{padding:5px 22px;background:linear-gradient(180deg,#cf1c1c,#991010);border:2px solid var(--gold);border-radius:6px;color:var(--goldL);font-family:"Ma Shan Zheng",serif;font-size:22px;letter-spacing:5px}
+.cpair{width:100%;display:flex;gap:10px}.cscr{flex:1;padding:10px;border-radius:6px;background:linear-gradient(180deg,#c91919,#8d0f13);border:2px solid var(--gold);color:var(--goldL);text-align:center;font-family:"Ma Shan Zheng",serif;font-size:19px}
+.cen{font-size:11.8px;color:rgba(255,233,153,.82);text-align:center;font-style:italic}
+.foot{text-align:center;margin-top:26px;font-size:12.5px;color:rgba(255,233,153,.75)}
+.mbk{position:fixed;inset:0;background:rgba(24,3,5,.76);backdrop-filter:blur(6px);z-index:50;display:none;align-items:center;justify-content:center;padding:14px}
+.mbk.open{display:flex}
+.mcard{width:min(450px,100%);max-height:92vh;overflow-y:auto;border-radius:22px;background:linear-gradient(160deg,#fffbf0,#ffecd0);color:var(--ink);border:3px solid var(--gold);padding:24px 22px 20px;text-align:center;position:relative;box-shadow:0 24px 60px rgba(0,0,0,.55)}
+.mcard.wide{width:min(820px,100%);text-align:left}
+.mcls{position:absolute;top:10px;right:12px;width:32px;height:32px;border-radius:50%;border:1px solid rgba(150,40,20,.25);background:rgba(255,255,255,.8);cursor:pointer;font-size:18px;color:#7c1313}
+.mtitle{font-family:"Ma Shan Zheng",serif;font-size:28px;color:#9e1414;margin-bottom:8px}
+html[lang="en"] .mtitle{font-family:"Noto Serif SC",Georgia,serif;font-weight:900;font-size:22px}
+.fvis{margin:10px auto 14px;width:96px;height:96px;border-radius:50%;background:linear-gradient(145deg,#c91f1f,#7a0e12);border:3px solid var(--gold);display:grid;place-items:center;color:var(--goldL);font-family:"Ma Shan Zheng",serif;font-size:34px}
+.shake{animation:shk .5s infinite}@keyframes shk{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(10deg)}}
+.flvl{display:inline-block;padding:3px 14px;border-radius:99px;background:#c91f1f;color:#ffe999;font-size:12.5px;font-weight:700;margin-bottom:8px}
+.fpoem{font-family:"Ma Shan Zheng",serif;font-size:22px;line-height:1.45;color:#6b1313;margin:8px 0 10px}
+html[lang="en"] .fpoem{font-family:"Noto Serif SC",Georgia,serif;font-size:16.5px;font-weight:700}
+.fexp{font-size:13.5px;line-height:1.65;color:#54281b;background:rgba(255,255,255,.7);padding:11px;border-radius:12px;margin-bottom:14px}
+.playout{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px;align-items:start}
+.pprev{background:rgba(70,12,12,.08);border:1.5px solid rgba(185,125,20,.35);border-radius:15px;padding:10px;display:flex;justify-content:center}
+#pcvs{width:100%;max-width:290px;height:auto;border-radius:10px;box-shadow:0 12px 26px rgba(40,5,8,.35)}
+.pform{display:flex;flex-direction:column;gap:11px}
+.fld label{display:block;font-size:12px;font-weight:700;color:#7c1f14;margin-bottom:4px}
+.fld input,.fld textarea,.fld select{width:100%;padding:8px 11px;border-radius:9px;border:1.5px solid rgba(185,125,20,.45);background:#fffdf8;color:var(--ink);font-family:inherit;font-size:13.5px}
+.sws{display:flex;gap:7px;flex-wrap:wrap}
+.sw{cursor:pointer;padding:5px 10px;border-radius:99px;border:2px solid transparent;color:#fff8e6;font-size:11.5px;font-weight:700;font-family:inherit}
+.sw.act{border-color:#3a100a;transform:scale(1.05)}
+.toast{position:fixed;top:20px;left:50%;transform:translateX(-50%) translateY(-20px);padding:9px 18px;border-radius:99px;background:linear-gradient(135deg,#fff5d6,#f5c542);color:#52140c;font-weight:700;font-size:13px;box-shadow:0 8px 22px rgba(0,0,0,.35);z-index:90;opacity:0;pointer-events:none;transition:.25s;max-width:92vw;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+@media(max-width:920px){.hero,.stage,.low,.playout{grid-template-columns:1fr}.hero{text-align:center}.hsub{margin:0 auto 16px}.stats{justify-content:center}.sgrid{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:560px){.igrid,.rbody{grid-template-columns:1fr}.cpair{flex-direction:column}.arow button{width:100%}}
+</style>
+</head>
+<body>
+<canvas id="fx"></canvas>
+<div class="lantern l"><svg width="68" height="168" viewBox="0 0 76 190"><line x1="38" y1="0" x2="38" y2="30" stroke="#f5c542" stroke-width="3"/><rect x="24" y="28" width="28" height="10" rx="3" fill="#f5c542"/><ellipse cx="38" cy="76" rx="32" ry="39" fill="#d91e1e" stroke="#f5c542" stroke-width="2"/><text x="38" y="85" text-anchor="middle" fill="#ffe999" font-family="Ma Shan Zheng,serif" font-size="26">福</text><rect x="24" y="114" width="28" height="10" rx="3" fill="#f5c542"/><path d="M34 124 L30 180 M38 124 L38 184 M42 124 L46 180" stroke="#f5c542" stroke-width="2.5"/></svg></div>
+<div class="lantern r"><svg width="68" height="168" viewBox="0 0 76 190"><line x1="38" y1="0" x2="38" y2="30" stroke="#f5c542" stroke-width="3"/><rect x="24" y="28" width="28" height="10" rx="3" fill="#f5c542"/><ellipse cx="38" cy="76" rx="32" ry="39" fill="#d91e1e" stroke="#f5c542" stroke-width="2"/><text x="38" y="85" text-anchor="middle" fill="#ffe999" font-family="Ma Shan Zheng,serif" font-size="26">吉</text><rect x="24" y="114" width="28" height="10" rx="3" fill="#f5c542"/><path d="M34 124 L30 180 M38 124 L38 184 M42 124 L46 180" stroke="#f5c542" stroke-width="2.5"/></svg></div>
+
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><span class="seal">羊</span><span id="u-brand">2027 · 丁未羊年 · 新春民俗画卷</span></div>
+    <div class="tools">
+      <button class="chip gold" id="b-poster">🖼️ 定制海报</button>
+      <button class="chip" id="b-fortune">🎋 摇签</button>
+      <button class="chip" id="b-rp">🧧 福袋</button>
+      <button class="chip" id="b-fw">🎆 烟花</button>
+      <button class="chip" id="b-snd">🔇 音效关</button>
+      <button class="chip" id="b-lang">🌐 EN</button>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div>
+      <div class="hbadge" id="u-hbadge">✦ 农历丁未年 · 2027年2月5日 — 2月20日 ✦</div>
+      <h1 id="u-htitle">三阳开泰 喜气羊羊</h1>
+      <p class="hsub" id="u-hsub">沿着十六日新春彩卷，对比南北地域年俗与地道年味，收集专属羊年福印，一键导出定制贺岁海报。</p>
+      <div class="stats">
+        <div class="cdbox" id="cdbox"><div class="cdlbl" id="cd-lbl">距2027<br>正月初一</div><div class="cdnums" id="cd-nums"></div></div>
+        <div class="pbox"><div class="phead"><span id="u-plbl">🏮 集福进度</span><strong id="p-txt">0 / 16</strong></div><div class="ptrack"><div class="pfill" id="p-bar"></div></div></div>
+      </div>
+    </div>
+    <div class="hart">
+      <svg viewBox="0 0 260 235" aria-label="2027 Goat">
+        <circle cx="130" cy="118" r="98" fill="#ffe999" opacity=".2"/>
+        <circle cx="130" cy="118" r="76" fill="#8f1116" stroke="#f5c542" stroke-width="4"/>
+        <path d="M96 76 C66 56,56 88,76 102" fill="none" stroke="#f5c542" stroke-width="13" stroke-linecap="round"/>
+        <path d="M164 76 C194 56,204 88,184 102" fill="none" stroke="#f5c542" stroke-width="13" stroke-linecap="round"/>
+        <ellipse cx="80" cy="106" rx="16" ry="9" transform="rotate(-18 80 106)" fill="#fff4df" stroke="#d49a2a" stroke-width="2"/>
+        <ellipse cx="180" cy="106" rx="16" ry="9" transform="rotate(18 180 106)" fill="#fff4df" stroke="#d49a2a" stroke-width="2"/>
+        <g fill="#fffaf0" stroke="#e2bd82" stroke-width="2"><circle cx="102" cy="166" r="21"/><circle cx="130" cy="170" r="24"/><circle cx="158" cy="166" r="21"/></g>
+        <path d="M90 154 Q130 172 170 154 L166 170 Q130 185 94 170Z" fill="#d11b1b" stroke="#f5c542" stroke-width="2"/>
+        <circle cx="130" cy="169" r="9" fill="#f5c542" stroke="#8c0c12" stroke-width="2"/>
+        <ellipse cx="130" cy="118" rx="40" ry="38" fill="#fffaf0" stroke="#e2bd82" stroke-width="2"/>
+        <g fill="#fffdf8" stroke="#e2bd82" stroke-width="1.6"><circle cx="110" cy="82" r="14"/><circle cx="130" cy="74" r="17"/><circle cx="150" cy="82" r="14"/></g>
+        <path d="M130 93 L134 99 L130 105 L126 99Z" fill="#d92626"/>
+        <path d="M108 117 Q116 109 124 117 M136 117 Q144 109 152 117" fill="none" stroke="#4a2117" stroke-width="3.2" stroke-linecap="round"/>
+        <ellipse cx="105" cy="128" rx="8" ry="5" fill="#ff8f8f" opacity=".6"/><ellipse cx="155" cy="128" rx="8" ry="5" fill="#ff8f8f" opacity=".6"/>
+        <path d="M121 138 Q130 146 139 138" fill="none" stroke="#7d251e" stroke-width="2.5" stroke-linecap="round"/>
+        <rect x="74" y="192" width="112" height="28" rx="14" fill="#c91f1f" stroke="#f5c542" stroke-width="2"/>
+        <text x="130" y="212" text-anchor="middle" fill="#ffe999" font-family="Ma Shan Zheng,serif" font-size="17" id="u-svgtag">丁未吉羊·2027</text>
+      </svg>
+      <div class="htip" id="u-htip">✨ 点击空白处绽放新春烟花 ✨</div>
+    </div>
+  </section>
+
+  <section>
+    <div class="rowhead">
+      <h2 class="stitle" id="u-tltitle">新春十六日习俗画卷</h2>
+      <div class="arrows">
+        <button class="chip" id="b-today" style="padding:4px 11px;font-size:12px">📍 定位今日</button>
+        <button class="abtn" id="b-prev">‹</button>
+        <button class="abtn" id="b-next">›</button>
+      </div>
+    </div>
+    <div class="strip" id="strip"></div>
+  </section>
+
+  <main class="stage" id="stage">
+    <div class="ribbon"></div>
+    <div class="vis">
+      <div class="vtop"><span id="s-idx">1 / 16</span><span class="cpill"><span class="cdot"></span><span id="s-cname"></span></span></div>
+      <div class="svgw" id="s-svg"></div>
+      <div class="rhyme" id="s-rhyme"></div>
+    </div>
+    <div class="info">
+      <div>
+        <div class="meta"><span class="mbadge" id="s-lunar"></span><span class="mdate" id="s-solar"></span></div>
+        <h2 class="stitle2" id="s-title"></h2>
+      </div>
+      <p class="sdesc" id="s-desc"></p>
+      <div class="rpanel">
+        <div class="rhead"><span id="u-rtitle">🗺️ 地域年俗对比</span><div class="rtabs" id="rtabs"></div></div>
+        <div class="rbody">
+          <div class="ritem"><b id="u-rc">特色习俗</b><span id="r-custom"></span></div>
+          <div class="ritem"><b id="u-rf">地道年味</b><span id="r-food"></span></div>
+        </div>
+      </div>
+      <div class="igrid">
+        <div class="ibox"><h4 id="u-yj">✦ 今日宜忌</h4><div class="tags" id="s-yj"></div></div>
+        <div class="ibox"><h4 id="u-fd">🍜 经典年味</h4><div class="ftxt" id="s-food"></div></div>
+      </div>
+      <div class="bless" id="s-bless"></div>
+      <div class="arow">
+        <button class="btnP" id="b-act"></button>
+        <button class="btnS" id="b-stamp"></button>
+      </div>
+    </div>
+  </main>
+
+  <section class="low">
+    <div class="card">
+      <div class="rowhead"><h3 class="stitle" style="font-size:16px" id="u-swtitle">丁未羊年 · 十六福印墙</h3><button class="chip" id="b-rst" style="padding:3px 9px;font-size:11px">重置</button></div>
+      <p style="font-size:12px;opacity:.82" id="u-swdesc">点击方格跳转当日，集齐 16 枚解锁圆满贺词。</p>
+      <div class="sgrid" id="sgrid"></div>
+    </div>
+    <div class="card">
+      <div class="rowhead"><h3 class="stitle" style="font-size:16px" id="u-cptitle">新春换联 · 吉祥纳福</h3><button class="chip" id="b-swap" style="padding:3px 10px;font-size:11.5px">🔄 换一副</button></div>
+      <div class="cbox"><div class="chp" id="cp-h"></div><div class="cpair"><div class="cscr" id="cp-s"></div><div class="cscr" id="cp-x"></div></div><div class="cen" id="cp-e"></div></div>
+    </div>
+  </section>
+
+  <footer class="foot" id="u-foot">2027 丁未羊年 · 愿你我岁月安暖、喜气羊羊、万事胜意 ✦</footer>
+</div>
+
+<div class="mbk" id="mbk"><div class="mcard">
+  <button class="mcls" id="mcls">×</button>
+  <h3 class="mtitle" id="mt"></h3><div class="fvis" id="mv">签</div><div class="flvl" id="mb"></div>
+  <div class="fpoem" id="mp"></div><div class="fexp" id="me"></div>
+  <button class="btnP" id="ma" style="width:100%"></button>
+</div></div>
+
+<div class="mbk" id="pbk"><div class="mcard wide">
+  <button class="mcls" id="pcls">×</button>
+  <h3 class="mtitle" id="u-pmt">🖼️ 2027 羊年专属贺岁海报</h3>
+  <div class="playout">
+    <div class="pprev"><canvas id="pcvs" width="900" height="1360"></canvas></div>
+    <div class="pform">
+      <div class="fld"><label id="u-ls">你的署名（落款）</label><input id="in-s" maxlength="16" value="林晓"></div>
+      <div class="fld"><label id="u-lr">祝福对象（选填）</label><input id="in-r" maxlength="18" value="亲爱的朋友们"></div>
+      <div class="fld"><label id="u-lp">祝福主题</label><select id="in-p"></select></div>
+      <div class="fld"><label id="u-lw">定制祝福语</label><textarea id="in-w" rows="3" maxlength="80"></textarea></div>
+      <div class="fld"><label id="u-lt">海报传统色</label><div class="sws" id="sws">
+        <button type="button" class="sw act" data-t="crimson" style="background:linear-gradient(135deg,#c91f1f,#6b080e)">朱砂金红</button>
+        <button type="button" class="sw" data-t="blue" style="background:linear-gradient(135deg,#186f8c,#0c2c48)">景泰瑞蓝</button>
+        <button type="button" class="sw" data-t="jade" style="background:linear-gradient(135deg,#1f7a5c,#093326)">翡翠迎春</button>
+        <button type="button" class="sw" data-t="purple" style="background:linear-gradient(135deg,#7a308f,#30104a)">紫气东来</button>
+      </div></div>
+      <button class="btnP" id="b-dl" style="width:100%">⬇️ 导出 PNG 海报</button>
+      <p id="u-ptip" style="font-size:12px;color:#7c4734">900×1360 高清竖版，适合朋友圈与亲友群分享。</p>
+    </div>
+  </div>
+</div></div>
+<div class="toast" id="toast"></div>
+
+<script>
+(()=>{
+const UI={
+ zh:{title:"三阳开泰 · 2027丁未羊年新春习俗绘卷",brand:"2027 · 丁未羊年 · 新春民俗画卷",poster:"🖼️ 定制海报",fort:"🎋 摇签",rp:"🧧 福袋",fw:"🎆 烟花",soff:"🔇 音效关",son:"🔊 音效开",lang:"🌐 EN",hb:"✦ 农历丁未年 · 2027年2月5日 — 2月20日 ✦",ht:"三阳开泰 喜气羊羊",hs:"沿着十六日新春彩卷，对比南北地域年俗与地道年味，收集专属羊年福印，一键导出定制贺岁海报。",st:"丁未吉羊·2027",tip:"✨ 点击空白处绽放新春烟花 ✨",cdb:"距2027<br>正月初一",cdd:"新春佳节<br>进行中",cda:"2027羊年<br>圆满吉祥",cdt:"新春大吉！",cat:"喜气羊羊",cdu:["天","时","分","秒"],pl:"🏮 集福进度",pf:n=>`${n} / 16 枚`,tlt:"新春十六日习俗画卷",loc:"📍 定位今日",td:"今日",idx:i=>`第 ${i} / 16 卷`,rt:"🗺️ 地域年俗对比",rg:{north:"北方",jiangnan:"江南",lingnan:"岭南",southwest:"西南"},rc:"特色习俗",rf:"地道年味",yj:"✦ 今日宜忌",yi:"宜·",ji:"忌·",fd:"🍜 经典年味",bp:"🐑 羊年寄语：",st0:s=>`🔖 打卡盖「${s}」印`,st1:s=>`✓ 已集「${s}」印`,swt:"丁未羊年 · 十六福印墙",swd:"点击方格跳转当日，集齐 16 枚解锁圆满贺词。",rst:"重置",cpt:"新春换联 · 吉祥纳福",swp:"🔄 换一副",ft:"2027 丁未羊年 · 愿你我岁月安暖、喜气羊羊、万事胜意 ✦",pmt:"🖼️ 2027 羊年专属贺岁海报",ls:"你的署名（落款）",lr:"祝福对象（选填）",lp:"祝福主题",lw:"定制祝福语",lt:"海报传统色",ds:"林晓",dr:"亲爱的朋友们",sw:{crimson:"朱砂金红",blue:"景泰瑞蓝",jade:"翡翠迎春",purple:"紫气东来"},dl:"⬇️ 导出 PNG 海报",ptip:"900×1360 高清竖版，适合朋友圈与亲友群分享。",dlok:"🎉 海报已导出 PNG，快去分享喜气吧！",lin:(l,c)=>`📍 已定位今日：${l} · ${c}`,lbf:d=>`距2027除夕约 ${d} 天，已为你打开除夕预览`,laf:"新春已圆满落幕，展示元宵节盛景",sndok:"已开启五声音阶古风音效",rstok:"福印已重置",has:(l,s)=>`已集过「${l}·${s}」`,got:(n,s)=>`获得第 ${n} 枚福印「${s}」`,cpo:h=>`已换春联：「${h}」`,fwo:"🎇 烟花绽放！点击任意处可续放",adt:"福满羊年·圆满",adb:"16 / 16 集齐",adp:"十六春风织锦绣，\n三阳开泰福绵长！",ade:"你已逛遍丁未羊年除夕至元宵的每一段民俗时光！愿好运与安康常伴。",adbtn:"🎆 再次庆贺",ftt:"丁未羊年灵签",ftb:"诚心摇签",ftp:"正在摇出2027新年上签……",fte:"默念新年心愿，揭晓吉祥签诗！",ftw:"摇签中…",fta:"收下吉签",rpt:"新春福袋",rpa:"开心收下",rdt:"元宵灯谜",rdb:"正月十四猜谜",rdn:"再猜一则"},
+ en:{title:"2027 Year of the Goat · Spring Festival Scroll",brand:"2027 · Year of the Goat · Interactive Scroll",poster:"🖼️ Poster",fort:"🎋 Fortune",rp:"🧧 Gift",fw:"🎆 Fireworks",soff:"🔇 Sound Off",son:"🔊 Sound On",lang:"🌐 中文",hb:"✦ Lunar Dingwei Year · Feb 5 — Feb 20, 2027 ✦",ht:"Three Goats Bring Spring",hs:"Explore 16 days of Chinese New Year customs, compare traditions across 4 regions, collect stamps, and export your PNG greeting poster.",st:"2027 · GOAT",tip:"✨ Click anywhere to launch fireworks ✨",cdb:"Until CNY<br>Day 1",cdd:"Festival<br>Active",cda:"2027 Goat<br>Blessings",cdt:"Happy New Year!",cat:"Joy All Year",cdu:["D","H","M","S"],pl:"🏮 Stamps",pf:n=>`${n} / 16`,tlt:"16-Day Spring Festival Scroll",loc:"📍 Today",td:"TODAY",idx:i=>`Scroll ${i} / 16`,rt:"🗺️ Regional Customs",rg:{north:"North",jiangnan:"Jiangnan",lingnan:"Lingnan",southwest:"Southwest"},rc:"Local Custom",rf:"Signature Dish",yj:"✦ Do & Avoid",yi:"Do · ",ji:"No · ",fd:"🍜 Classic Food",bp:"🐑 Goat Wish: ",st0:s=>`🔖 Stamp "${s}"`,st1:s=>`✓ Saved "${s}"`,swt:"Year of the Goat · 16 Stamp Wall",swd:"Click any seal to jump; collect all 16 for a grand blessing.",rst:"Reset",cpt:"Spring Couplets",swp:"🔄 Shuffle",ft:"2027 Year of the Goat · Warmth, harmony, and endless joy ✦",pmt:"🖼️ 2027 Greeting Poster",ls:"Your Name",lr:"To (Optional)",lp:"Greeting Theme",lw:"Custom Message",lt:"Color Theme",ds:"Alex Lin",dr:"Dear Friends",sw:{crimson:"Cinnabar Red",blue:"Cloisonné Blue",jade:"Jade Green",purple:"Royal Purple"},dl:"⬇️ Export PNG Poster",ptip:"900×1360 HD portrait ready for sharing.",dlok:"🎉 PNG poster downloaded!",lin:(l,c)=>`📍 Today: ${l} · ${c}`,lbf:d=>`${d} days to NY Eve — previewing Eve!`,laf:"Festival ended — showing Lantern Festival!",sndok:"Pentatonic chime audio enabled!",rstok:"Stamps reset",has:(l,s)=>`Already saved "${s}"`,got:(n,s)=>`Collected stamp #${n} "${s}"!`,cpo:h=>`Couplet: "${h}"`,fwo:"🎇 Click anywhere for more fireworks!",adt:"All 16 Collected!",adb:"16 / 16 Complete",adp:"Sixteen days of festive cheer,\nBright blessings all year!",ade:"You explored every custom from Eve to Lantern Festival. May 2027 be radiant and peaceful!",adbtn:"🎆 Celebrate",ftt:"2027 Fortune Stick",ftb:"Make a Wish",ftp:"Drawing your 2027 fortune…",fte:"Focus on your New Year wish!",ftw:"Drawing…",fta:"Receive Luck",rpt:"Lucky Red Packet",rpa:"Claim Joy",rdt:"Lantern Riddle",rdb:"Day 14 Wordplay",rdn:"Next Riddle"}
+};
+
+const DAYS=[
+["chuxi","2027-02-05","岁","#c91f1f","#52070b","#871117","fireworks","除夕","2027年2月5日 · 周五","2月5日","守岁团圆","守岁团圆 · 辞旧迎新","朱砂红","除夕贴红联，守岁迎春来","全家贴春联、挂灯笼、吃年夜饭，围炉守岁迎接丁未羊年。",["贴春联","吃年夜饭","守岁"],["抱怨","摔碗"],"饺子、全鱼、八宝饭与腊味拼盘。","辞旧迎新，愿你家人皆安康。","🎆 燃放守岁烟花","NY Eve","Feb 5, 2027 · Fri","Feb 5","Reunion","Reunion Dinner & Vigil","Cinnabar","Red couplets gleam as we stay up welcoming spring.","Families hang lanterns, share the Reunion Dinner, and stay up late welcoming 2027.",["Couplets","Feast","Vigil"],["Harsh Words","Breaking Bowls"],"Dumplings, whole fish, Eight-Treasure rice.","Peace and joy fill your home.","🎆 Launch Fireworks",{north:["包饺子藏硬币祈好运","猪肉白菜饺子、红烧鲤鱼"],jiangnan:["吃团圆饭留鱼尾寓意有余","八宝鸭、蛋饺、八宝饭"],lingnan:["逛花市买桃花年桔","盆菜、白切鸡、发菜蚝豉"],southwest:["围火塘守岁晒腊肉","烟熏腊肉、甜烧白"]},{north:["Wrap dumplings with lucky coins","Pork dumplings, braised carp"],jiangnan:["Leave fish tail for surplus","Eight-treasure duck, egg dumplings"],lingnan:["Visit flower markets for luck","Poon choi, poached chicken"],southwest:["Gather round hearth fires","Smoked pork, sweet pork belly"]}],
+["day1","2027-02-06","春","#d9381e","#5c0d07","#941d10","redpackets","正月初一","2027年2月6日 · 周六","2月6日","拜年贺岁","拜年贺岁 · 三阳开泰","绛红","大年初一头一天，拜年贺岁笑开颜","换新衣、向长辈拜年领压岁钱，不动扫帚留住满屋福气。",["穿新衣","拜年","吃汤圆"],["扫地","睡懒觉"],"素馅饺子、年糕、汤圆。","羊年伊始，万事开门红！","🧧 洒下红包雨","Day 1","Feb 6, 2027 · Sat","Feb 6","New Year","Greetings & Red Packets","Crimson","On Day One we smile and greet with blessings.","Wear new clothes, greet elders for red packets, avoid sweeping away luck.",["New Clothes","Greet Elders","Tangyuan"],["Sweeping","Sleeping In"],"Veg dumplings, rice cake, tangyuan.","A radiant start to 2027!","🧧 Red Packet Rain",{north:["给长辈拜年串门儿","素饺子、冰糖葫芦"],jiangnan:["喝甜圆烧头香祈福","桂花酒酿圆子、春卷"],lingnan:["派利是看醒狮采青","煎堆、油角、萝卜糕"],southwest:["喝元宝茶背糍粑走亲戚","红糖汤圆、油炸糍粑"]},{north:["Visit elders & neighbors","Veg dumplings, candied hawthorn"],jiangnan:["Sweet soup & temple visit","Osmanthus wine tangyuan"],lingnan:["Give lai see & lion dances","Sesame balls, turnip cake"],southwest:["Visit kin with sticky cakes","Brown sugar tangyuan"]}],
+["day2","2027-02-07","暖","#c83e63","#4d0b22","#82183b","petals","正月初二","2027年2月7日 · 周日","2月7日","回娘家","姑爷节 · 欢喜回娘家","胭脂红","初二女婿看丈人，提篮贺礼喜迎门","女儿携夫婿带双数礼回娘家吃开年饭，北方吃初二面祈长久。",["回娘家","送双数礼","吃开年饭"],["单数礼","早归"],"拌面、发糕、白切鸡与生菜。", "愿亲情如桃花般温暖常在。","🌸 飘落桃花雨","Day 2","Feb 7, 2027 · Sun","Feb 7","In-Laws","Visiting Bride's Family","Rouge","Couples travel home with paired gifts and laughter.","Married daughters bring paired gifts home for a warm opening banquet.",["Visit Home","Paired Gifts","Feast"],["Odd Gifts","Leaving Early"],"Long noodles, sponge cake, chicken.","Warm family love all year.","🌸 Peach Petals",{north:["祭财神吃初二面","三鲜打卤面、酱牛肉"],jiangnan:["提火腿黄酒回门","酱鸭、糖年糕、油爆虾"],lingnan:["开年饭捞生菜生财","烧鹅、发菜猪手"],southwest:["晒冬阳嗑瓜子话家常","甜酒酿、麻辣牛肉干"]},{north:["Honor Wealth God, eat noodles","Gravy noodles, spiced beef"],jiangnan:["Bring ham & yellow wine","Soy duck, glazed shrimp"],lingnan:["Opening feast with lettuce","Roast goose, pork knuckle"],southwest:["Sunny chats with kin","Sweet wine, spicy beef"]}],
+["day3","2027-02-08","安","#7d2c68","#320b2c","#5b1a52","lanterns","正月初三","2027年2月8日 · 周一","2月8日","赤狗日","小年朝 · 惬意睡到饱","绛紫","初三睡到饱，老鼠娶亲悄","古俗宜静不宜动，安心补觉歇息；夜里早熄灯让位老鼠娶亲。",["睡到饱","品茶读书","早睡"],["拌嘴","远行"],"酥脆合子、蒸芋头、清茶。","养足精神，羊年扬眉吐气！","✨ 撒下星光眠","Day 3","Feb 8, 2027 · Mon","Feb 8","Rest Day","Rest & Mouse Wedding","Plum","Sleep late on Day Three while mice wed quietly.","A cozy day to rest and recharge; lights dim early for the Mouse Wedding myth.",["Sleep In","Sip Tea","Rest"],["Arguing","Long Trips"],"Stuffed Hezi pancakes, taro.","Recharge for bright days ahead.","✨ Starlight Glow",{north:["烙合子往家转","韭菜鸡蛋合子、小米粥"],jiangnan:["泡茶听新年老故事","龙井茶、酥糖、蒸芋艿"],lingnan:["避免争执郊野散步","凉茶、马蹄糕、糖水"],southwest:["烤炭火去茶馆晒太阳","盖碗茶、炒瓜子"]},{north:["Bake flaky Hezi turnovers","Chive turnovers, millet"],jiangnan:["Sip tea, tell folklore","Longjing tea, taro"],lingnan:["Relaxed park walks","Herbal tea, chestnut cake"],southwest:["Sunny teahouse lounging","Gaiwan tea, melon seeds"]}],
+["day4","2027-02-09","灶","#e05a1e","#521a06","#8f320d","fireworks","正月初四","2027年2月9日 · 周二","2月9日","接灶神","接神日 · 恭迎灶王归","柿子橙","初四接灶神，全家吃折罗","傍晚备果点迎灶王归位，全家把年菜汇成香浓“折罗”。",["迎灶神","理厨房","吃折罗"],["远行","浪费"],"折罗大烩菜、春饼合菜、蜜橘。","三餐四季皆温柔丰盛。","🔥 点燃暖烟火","Day 4","Feb 9, 2027 · Tue","Feb 9","Hearth God","Welcome Kitchen God","Persimmon","Greet the Kitchen God over a warm hearth stew.","Welcome the Kitchen God back home and combine dishes into hearty Zheluo stew.",["Hearth God","Tidy Kitchen","Stew"],["Far Travel","Waste"],"Mixed festive stew, spring pancakes.","Warm hearths and full bowls.","🔥 Hearth Sparks",{north:["点香接灶吃折罗春饼","折罗烩菜、春饼合菜"],jiangnan:["擦亮灶台供橘子糕团","三鲜年糕烩、青菜煲"],lingnan:["摆烧肉斋菜清茶迎神","罗汉斋、腊味煲"],southwest:["烧旺火塘炖酸菜腊肉","酸菜腊排骨、炸酥肉"]},{north:["Light incense, eat Zheluo","Mixed stew, pancakes"],jiangnan:["Polish stove with oranges","Rice cake stew"],lingnan:["Offer roast pork & tea","Buddha's delight, claypot"],southwest:["Stoke fire for sour hotpot","Pickled veg rib pot"]}],
+["day5","2027-02-10","财","#c88b0a","#4b2c04","#86540a","coins","正月初五","2027年2月10日 · 周三","2月10日","迎财神","破五节 · 欢喜迎财神","帝王金","初五迎财神，金银滚滚来","打破年节禁忌，开窗迎五路财神，吃元宝饺子避是非。",["迎财神","包饺子","定目标"],["懈怠","是非"],"元宝饺子、春卷、甜橙。","五路财神齐敲门，财源滚滚！","💰 洒下金元宝","Day 5","Feb 10, 2027 · Wed","Feb 10","Wealth God","Welcome Wealth God","Gold","Open doors on Day Five for golden fortune.","Taboos lift as homes welcome the Five Gods of Wealth and eat ingot dumplings.",["Wealth God","Dumplings","Goals"],["Laziness","Gossip"],"Ingot dumplings, golden spring rolls.","Abundance flows all year!","💰 Gold Ingot Rain",{north:["捏紧饺子边避是非","猪肉韭菜元宝饺子"],jiangnan:["迎路头摆鲤鱼羊头","红烧鲤鱼、黄金春卷"],lingnan:["挂生菜利是喝早茶","金沙虾饺、萝卜糕"],southwest:["财神巡游吃炸汤圆","黄金蛋饺、红糖糍粑"]},{north:["Pinch pleats tightly","Pork & chive dumplings"],jiangnan:["Honor Road Wealth God","Braised carp, spring rolls"],lingnan:["Hang lettuce & dim sum","Shrimp dumplings, turnip cake"],southwest:["Street parades & treats","Egg dumplings, crispy rice balls"]}],
+["day6","2027-02-11","顺","#1f7a5c","#073528","#125c46","petals","正月初六","2027年2月11日 · 周四","2月11日","送穷启市","送穷日 · 启市大吉昌","翡翠绿","初六送穷鬼，开市大吉昌","打扫清垃圾送走晦气，商铺挂红启市，六六大顺。",["大扫除","启市","踏青"],["囤杂物","愁闷"],"炒青菜、煎年糕、红枣茶。","晦气全清零，工作顺遂！","🍃 挥走烦恼风","Day 6","Feb 11, 2027 · Thu","Feb 11","Fresh Start","Clear Clutter & Open","Jade","Sweep old clutter away as markets thrive anew.","Deep-clean away worries while shops reopen with red ribbons and drums.",["Clean","Reopen","Walk"],["Hoarding","Frowning"],"Stir-fried greens, seared rice cake.","Smooth sailing in 2027!","🍃 Spring Breeze",{north:["清空垃圾送穷开市","翠绿菜心、驴打滚"],jiangnan:["老字号开市园林踏青","马兰头香干、荠菜年糕"],lingnan:["派开工利是醒狮开张","生财猪手、芥兰叉烧"],southwest:["清扫院落赶春集","清炒豌豆尖、蘸水豆花"]},{north:["Take out holiday trash","Crisp greens, rolled cake"],jiangnan:["Shops open, garden walks","Herb tofu, rice cake"],lingnan:["Work lai see & lions","Pork knuckle, char siu"],southwest:["Visit spring markets","Pea shoots, tofu pudding"]}],
+["day7","2027-02-12","健","#186f8c","#082d3b","#114d63","fireworks","正月初七","2027年2月12日 · 周五","2月12日","人日节","人日节 · 众生共庆生","景泰蓝","初七为人日，七菜羹汤鲜","传说女娲第七日造人，吃七宝羹捞鱼生祝健康高升。",["吃七宝羹","捞鱼生","登高"],["熬夜","苛责"],"七宝羹、彩丝鱼生、长寿面。","人日快乐，人生风生水起！","🎉 捞起风生水起","Day 7","Feb 12, 2027 · Fri","Feb 12","Human Day","Renri · Shared Birthday","Cloisonné","Day Seven honors humanity with seven-herb soup.","Everyone's birthday! Cook nourishing 7-herb soup and toss Yusheng high.",["7-Herb Soup","Yusheng","Hike"],["Late Nights","Doubt"],"7-herb spring soup, colorful fish salad.","Vibrant health & rising luck!","🎉 Toss Yusheng",{north:["吃长寿面贴人胜剪纸","西红柿鸡蛋长寿面"],jiangnan:["煮七宝春蔬羹清吉平安","七菜羹、清炒芦蒿"],lingnan:["高高捞起彩丝鱼生","顺德鱼生、七菜肉汤"],southwest:["登高踏青游百病","折耳根、酸汤豆腐"]},{north:["Eat long noodles","Tomato egg noodles"],jiangnan:["Simmer 7 spring greens","7-herb broth"],lingnan:["Toss Yusheng salad high","Shunde fish salad"],southwest:["Walk away ailments","Wild herb salad, sour tofu"]}],
+["day8","2027-02-13","明","#2b5cb0","#0c1d44","#193675","lanterns","正月初八","2027年2月13日 · 周六","2月13日","谷日顺星","谷日节 · 顺星点明灯","群青蓝","初八谷日到，顺星点灯明","爱惜五谷，傍晚点灯仰望星空祈愿前途光明。",["惜粮","顺星点灯","行善"],["浪费","米缸空"],"杂粮五谷粥、八宝饭。","星河长明，佑你前路璀璨。","🏮 点亮顺星灯","Day 8","Feb 13, 2027 · Sat","Feb 13","Star Day","Grain & Star Lamps","Ultramarine","Day Eight honors grain beneath glowing stars.","Cherish food and light small lamps at dusk for guidance and smooth paths.",["Cherish Food","Stargaze","Kindness"],["Waste","Empty Jar"],"Multigrain congee, sesame tangyuan.","Stars guide every step!","🏮 Light Star Lamps",{north:["窗台点小油灯祭星","五谷粥、黑芝麻元宵"],jiangnan:["带娃认五谷水边放生","八宝甜饭、清蒸白鱼"],lingnan:["选“八”吉日开张喝粥","瑶柱五谷粥、煲仔饭"],southwest:["米缸添满喝暖胃杂粮羹","玉米羹、南瓜糯米饭"]},{north:["Light windowsill lamps","5-grain congee"],jiangnan:["Release fish, honor grains","Eight-treasure rice"],lingnan:["Open shops, eat congee","Scallop congee, claypot"],southwest:["Fill rice jars full","Corn soup, pumpkin rice"]}],
+["day9","2027-02-14","福","#a86e18","#3b2104","#6b3e0a","lanterns","正月初九","2027年2月14日 · 周日","2月14日","天公生","天公生 · 敬天祈良缘","琥珀金","初九天公生，焚香祈太平","玉皇诞辰逢2027情人节，双倍甜蜜许下美好心愿！",["许愿","表达爱意","行善"],["恶言","不敬"],"红龟粿、寿面线、甘蔗茶。","吉星高照，爱与好运常伴！","🏮 放飞心愿灯","Day 9","Feb 14, 2027 · Sun","Feb 14","Jade Emperor","Sky Wishes & Love","Amber","Send prayers for peace and love beneath open skies.","Honoring the Jade Emperor coincides with Valentine's Day in 2027 — double joy!",["Wish","Express Love","Kindness"],["Harshness","Rude"],"Turtle pastry, longevity noodles, sugarcane.","Love and wishes bloom!","🏮 Sky Lanterns",{north:["晴空晒暖共品甜蜜年糕","蜜枣切糕、冰糖炖梨"],jiangnan:["素果清茶祈烟雨调匀","桂花糖芋苗、寿面线"],lingnan:["甘蔗供桌隆重拜天公","红龟粿、黑糖发糕"],southwest:["古镇钟鼓许愿写爱意","红糖锅盔、冰粉汤圆"]},{north:["Share sweet date cakes","Date cake, pear soup"],jiangnan:["Offer tea for spring rain","Osmanthus taro"],lingnan:["Sugarcane outdoor altars","Red turtle cake"],southwest:["Write town wish plaques","Brown sugar flatbread"]}],
+["day10","2027-02-15","稳","#7a583b","#301d0e","#57371d","coins","正月初十","2027年2月15日 · 周一","2月15日","石头节","石头节 · 稳如泰山石","檀褐","初十石头生，五谷丰登稳","十谐音石，歇用石器感恩大地，祈愿根基稳固。",["踏实稳重","吃面饼","感恩"],["搬大石","急躁"],"莜面、烙馅饼、手工馍。","脚下有根，稳稳幸福！","✨ 金辉祈安稳","Day 10","Feb 15, 2027 · Mon","Feb 15","Stone Day","Steady Foundations","Sandalwood","Honor earth and stone to ground every harvest.","Millstones rest today, symbolizing resilience, gratitude, and steady roots.",["Stay Grounded","Flatbread","Thanks"],["Rushing","Heavy Lift"],"Oat noodles, stuffed flatbread.","Calm strength and steady joy.","✨ Steady Glow",{north:["石磨贴红纸供奉烙饼","莜面栲栳栳、葱油饼"],jiangnan:["石臼歇工蒸桂花糕","咸肉菜饭、黄酒炖蛋"],lingnan:["煲莲藕排骨汤稳元气","莲藕花生汤、腊肠饭"],southwest:["石板路吃石磨嫩豆花","石磨豆花、玉米馍馍"]},{north:["Tie red ribbons on mills","Oat noodles, scallion cake"],jiangnan:["Rest mortars, steam cakes","Cured pork veggie rice"],lingnan:["Simmer lotus root soup","Lotus soup, sausage rice"],southwest:["Stone-ground tofu feast","Silky tofu, corn buns"]}],
+["day11","2027-02-16","合","#9e2b3e","#420b15","#701727","petals","正月十一","2027年2月16日 · 周二","2月16日","子婿日","子婿日 · 把酒话团圆","枣红","十一请子婿，阖家话团圆","岳父家专宴女婿，把酒共话新年期盼。",["款待亲朋","小酌","备灯"],["冷落","浪费"],"合子、桂花米酒、炖鸡汤。","有爱即家，举杯尽欢！","🌸 洒落桂花香","Day 11","Feb 16, 2027 · Tue","Feb 16","Family Toast","Son-in-Law Banquet","Jujube","Gather kin around and toast where love is found.","In-laws host sons-in-law for a warm toast and plans for spring.",["Host Kin","Toast","Prep"],["Coldness","Waste"],"Stuffed turnovers, osmanthus wine.","Warmth and lasting bonds!","🌸 Osmanthus Rain",{north:["烙金黄合子寓意合欢","羊肉合子、小鸡炖蘑菇"],jiangnan:["温花雕酒配油焖春笋","花雕醉鸡、油焖春笋"],lingnan:["围炉清甜椰子鸡火锅","椰子鸡、手打牛肉丸"],southwest:["院坝长桌宴筹备花灯","菌子土鸡汤、椒麻鸡"]},{north:["Bake golden Hezi","Lamb Hezi, mushroom chicken"],jiangnan:["Warm Huadiao wine","Drunken chicken, bamboo"],lingnan:["Sweet coconut hotpot","Coconut chicken pot"],southwest:["Courtyard mushroom feast","Wild mushroom chicken"]}],
+["day12","2027-02-17","巧","#c44d1d","#4a1705","#822e0e","lanterns","正月十二","2027年2月17日 · 周三","2月17日","搭灯棚","搭灯棚 · 彩灯渐次兴","琉璃橙","十二搭灯棚，红绸映彩光","搭竹棚系红绸，糊制兔子灯与羊角灯迎接元宵。",["手作花灯","装点","约友"],["畏难","粗心"],"萝卜丝饼、烤红薯、糖画。","亲手编织属于你的光芒！","🏮 挂起吉祥灯","Day 12","Feb 17, 2027 · Wed","Feb 17","Arbors","Build Lantern Arbors","Amber","Bamboo arches rise with silk ready for festival glow.","Neighborhoods raise bamboo arbors and craft delicate animal lanterns.",["Craft","Decorate","Invite"],["Haste","Doubt"],"Radish puffs, sweet potato, sugar art.","Weave beauty into 2027!","🏮 String Lanterns",{north:["胡同扎宫灯走马灯","炸萝卜丸、烤白薯"],jiangnan:["桥畔挂荷花鲤鱼灯","萝卜酥饼、赤豆元宵"],lingnan:["祠堂悬八角手绘宫灯","芝麻糊、姜撞奶"],southwest:["园区巨型彩灯调光试亮","叶儿粑、红糖冰粉"]},{north:["Build alley lamp arches","Radish puffs, sweet potato"],jiangnan:["Hang lotus canal lamps","Radish pastry, bean soup"],lingnan:["Paint octagonal lamps","Sesame soup, ginger curd"],southwest:["Giant park lantern checks","Leaf rice cake, jelly"]}],
+["day13","2027-02-18","耀","#b31d28","#47070c","#7d121a","fireworks","正月十三","2027年2月18日 · 周四","2月18日","上灯日","上灯日 · 满院灯火明","宫墙红","十三点上灯，万家灯火明","家家正式挂起彩灯点亮灶灯，亦纪念忠义关公。",["点花灯","守信","散步"],["摸黑","失信"],"汤圆、麻花、姜枣茶。","心中常有明灯照亮前路！","🎆 点亮满院华灯","Day 13","Feb 18, 2027 · Thu","Feb 18","First Light","Light First Lanterns","Palace Red","Day Thirteen sparks ten thousand glowing courtyards.","Homes hang lanterns and ignite the first hearth light honoring loyalty.",["Light Up","Keep Word","Stroll"],["Darkness","Doubt"],"Sweet tangyuan, ginger-jujube tea.","Carry a warm light within!","🎆 Spark Lights",{north:["门楣挂宫灯吃上灯圆子","黑芝麻汤圆、姜枣茶"],jiangnan:["檐下挂彩灯小摊热腾腾","青团圆子、荠菜馄饨"],lingnan:["为新生宝宝举办开灯礼","姜葱炒蟹、上灯糖水"],southwest:["提灯串门漫步灯巷","花椒腊肠、甜酒圆子"]},{north:["Hang gate palace lamps","Sesame tangyuan, tea"],jiangnan:["Brighten eaves & lanes","Mini tangyuan, wontons"],lingnan:["Newborn lantern rituals","Ginger crab, sweet soup"],southwest:["Lantern strolls in alleys","Sausage, wine tangyuan"]}],
+["day14","2027-02-19","慧","#6d3b96","#29103f","#4d2372","riddle","正月十四","2027年2月19日 · 周五","2月19日","试灯猜谜","试灯日 · 笑语猜灯谜","紫棠","十四试花灯，灯谜笑语喧","元宵前夜彩灯试亮，悬红纸灯谜，喝清爽亮眼汤。",["猜灯谜","试花灯","雅集"],["闷闷","固步"],"亮眼汤、糟羹、桂花糕。","慧眼识美，笑语伴春风！","🧩 揭晓羊年灯谜","Day 14","Feb 19, 2027 · Fri","Feb 19","Riddle Night","Dress Rehearsal & Riddles","Amethyst","Lanterns rehearse as crowds chuckle at witty riddles.","Every lamp glows in preview while red riddle slips flutter from silk tassels.",["Riddles","Test Lamps","Laugh"],["Gloom","Stiffness"],"Bright-eye soup, osmanthus cake.","Sharp wit and bright joy!","🧩 Reveal Riddle",{north:["喝亮眼汤踩高跷猜谜","青菜亮眼汤、豆面糕"],jiangnan:["吃咸甜双味热闹糟羹","咸糟羹、核桃甜糊"],lingnan:["猜粤语谐音趣味谜面","双皮奶、鲜虾云吞"],southwest:["江畔试水灯搓明日汤圆","紫薯汤圆、钵钵鸡"]},{north:["Bright-eye soup & stilts","Greens soup, bean rolls"],jiangnan:["Savory & sweet Zaogeng","Zaogeng, walnut paste"],lingnan:["Witty pun riddles","Milk pudding, wontons"],southwest:["River lights & rolling dough","Yam tangyuan, skewers"]}],
+["day15","2027-02-20","圆","#d96b1f","#4d1b06","#8a360c","grandfinale","正月十五","2027年2月20日 · 周六","2月20日","元宵佳节","元宵节 · 火树银花夜","华灯橙红","十五闹元宵，花灯照人圆","新年首轮满月，赏灯舞龙吃汤圆，新春画卷圆满收官！",["赏满月","吃汤圆","舞龙"],["独闷","错月色"],"黑芝麻汤圆、花生元宵。","人月两圆，幸福圆满！","🎆 盛大烟花天灯","Day 15","Feb 20, 2027 · Sat","Feb 20","Lantern Fest","Full Moon Grand Finale","Glow","The first full moon beams over dazzling fireworks.","Dragon dances, lantern fairs, and sweet tangyuan close the 2027 Spring Festival!",["Full Moon","Tangyuan","Dragons"],["Gloom","Staying In"],"Black sesame tangyuan, peanut yuanxiao.","Complete joy and bright skies!","🎆 Grand Finale",{north:["吃滚元宵看震撼打铁花","山楂元宵、豌豆黄"],jiangnan:["夜游园灯放荷花河灯","宁波流心黑芝麻汤圆"],lingnan:["提花灯举风车行通济","姜汁汤圆、糖不甩"],southwest:["看铜梁火龙与自贡彩灯","红糖/鲜肉流心汤圆"]},{north:["Rolled yuanxiao & iron sparks","Hawthorn yuanxiao"],jiangnan:["Garden fairs & lotus lamps","Molten sesame tangyuan"],lingnan:["Walk Tongji with windmills","Ginger syrup tangyuan"],southwest:["Fire dragons & giant lamps","Sweet & savory tangyuan"]}]
+];
+
+const FORTUNES=[
+ ["上上大吉·三阳开泰","金风拂柳春来早，\n丁未祥云万里开。","事业与学业迎来突破，适合大胆开启新计划。","Supreme Luck","Golden breeze awakens spring,\nBright clouds open miles ahead.","Breakthroughs and helpful mentors await bold plans!"],
+ ["上吉·喜气洋洋","门迎瑞雪千重暖，\n户纳春光百事欢。","家庭和睦心境明朗，常有意外之喜叩门。","Great Joy","Warm snow greets your door,\nSpring joy brightens all.","Harmony and surprise delights multiply your luck."],
+ ["大吉·羊眉吐气","久蓄青云凌霄志，\n一朝舒翼九天风。","过往积累将在2027开花结果，高光将至！","Soaring High","Patient dreams reach clouds,\nWings catch soaring winds.","Dedication blooms brightly — your shining moment arrives."],
+ ["上上签·财源广进","玉润珠圆福满堂，\n五路春风送金香。","正财稳健、偏财有惊喜，感恩分享福更厚。","Abundant Wealth","Jade gleams in peaceful halls,\nSpring winds bring golden scent.","Steady growth and warm surprises enrich your year."],
+ ["上吉·人月两圆","花好月圆良宵永，\n心有灵犀万事通。","感情与人际温暖默契，美好缘分正在靠近。","Hearts United","Blossoms under round moon,\nKindred hearts connect.","Sweet relationships flourish and new bonds spark."]
+];
+const RPS=[
+ ["喜气洋洋福","羊年大吉，\n喜气洋洋！","烦恼绕道走，笑口常开！","Joyful Goat","Happy Goat Year,\nJoy everywhere!","May laughter greet every morning!"],
+ ["暴富暴美福","金玉满堂，\n钱包鼓鼓！","努力皆有回报，惊喜连连！","Prosperity","Treasures fill the hall,\nAbundance flows!","Every effort blossoms into rich reward!"],
+ ["平安顺遂福","三餐温热，\n四季安康！","愿你和挚爱岁岁平安相伴！","Peace & Health","Warm meals every day,\nCalm every season!","Vibrant health and loving company all year!"]
+];
+const RIDDLES=[
+ ["打一成语：白胖一只羊，走路照太阳。","谜底：三阳开泰 / 喜气洋洋","Three suns warm the gentle Goat.","Answer: Three Goats Bring Spring (三阳开泰)!"],
+ ["打一食物：脱红袍白又圆，热水转圈甜心窝。","谜底：汤圆（元宵）","White and round in boiling swirl, warming hearts.","Answer: Tangyuan (Sweet Rice Balls)!"],
+ ["打一年物：穿红袍装金光，风吹摇曳照门廊。","谜底：红灯笼","Crimson robe filled with golden glow above doors.","Answer: Red Lantern!"]
+];
+const COUPLETS=[
+ ["三阳开泰","金马奔腾辞旧岁","吉羊欢舞迎新春","Galloping Horse bids farewell; joyful Goat welcomes spring."],
+ ["喜气洋洋","春风得意千山绿","瑞气盈门万事兴","Spring paints hills green; auspicious cheer prospers every home."],
+ ["岁岁平安","一帆风顺吉星照","万事如意福临门","Smooth sails under lucky stars; blessings fill every door."],
+ ["财源广进","五路祥云随春至","四海鸿运伴羊来","Five lucky clouds ride spring; fortune follows the Goat."],
+ ["阖家欢乐","红灯高挂团圆夜","笑语长留幸福年","Lanterns glow on reunion night; laughter lasts all year."]
+];
+const PRESETS={
+ zh:[["三阳开泰·万象更新","三阳开泰","喜气羊羊","愿你在2027丁未羊年，岁岁常欢愉，万事皆胜意，阖家安康幸福！"],["财源广进·顺遂丰盈","招财进宝","顺遂丰盈","祝你2027事业蒸蒸日上，五路财神齐敲门，所盼皆所得！"],["平安喜乐·岁月安暖","岁岁平安","心暖花开","愿你新的一年三餐四季皆温柔，身体健康、眼里有光！"]],
+ en:[["Prosperous Spring","Happy 2027","Year of the Goat","Wishing you vibrant spring energy, joyful moments, and endless blessings!"],["Wealth & Success","Abundance","Rising Fortune","May every endeavor flourish and golden opportunities greet your door!"],["Peace & Health","Peace & Joy","Warm Seasons","May every season bring gentle days, vibrant health, and a peaceful heart!"]]
+};
+const THEMES={
+ crimson:["#9f1318","#56060b","rgba(255,225,130,.34)","rgba(58,6,10,.52)"],
+ blue:["#1c6b8c","#0a2540","rgba(180,235,255,.28)","rgba(8,28,50,.5)"],
+ jade:["#1f7a5c","#083024","rgba(180,255,220,.26)","rgba(6,38,28,.5)"],
+ purple:["#6d328f","#280e40","rgba(235,200,255,.28)","rgba(38,12,56,.5)"]
+};
+
+function getSVG(id){
+ const base=(bg,inner)=>`<svg viewBox="0 0 280 210"><circle cx="140" cy="104" r="84" fill="${bg}" opacity=".2"/>${inner}</svg>`;
+ const M={
+  chuxi:base("#ffe599",`<ellipse cx="140" cy="158" rx="98" ry="30" fill="#8f1c14" stroke="#f5c542" stroke-width="4"/><ellipse cx="140" cy="150" rx="82" ry="22" fill="#fff3d6"/><ellipse cx="140" cy="122" rx="40" ry="16" fill="#d49a2a"/><path d="M100 122 L108 146 Q140 156 172 146 L180 122Z" fill="#b97b14"/><ellipse cx="140" cy="120" rx="32" ry="10" fill="#e63e22"/><path d="M124 100 Q118 86 128 74 M140 94 Q134 80 144 66 M156 100 Q150 86 160 74" fill="none" stroke="#fff2c6" stroke-width="3" stroke-linecap="round"/><g transform="translate(216,52)"><rect x="-20" y="-20" width="40" height="40" fill="#d91e1e" stroke="#f5c542" stroke-width="2" transform="rotate(45)"/><text y="8" text-anchor="middle" fill="#ffe999" font-family="Ma Shan Zheng,serif" font-size="24" transform="rotate(180)">福</text></g>`),
+  day1:base("#ffe999",`<g transform="translate(82,110) rotate(-14)"><rect x="-28" y="-40" width="56" height="80" rx="7" fill="#d91e1e" stroke="#f5c542" stroke-width="3"/><circle cy="-8" r="11" fill="#f5c542"/><text y="-2" text-anchor="middle" fill="#8f0d0d" font-family="Ma Shan Zheng,serif" font-size="16">吉</text></g><g transform="translate(198,110) rotate(14)"><rect x="-28" y="-40" width="56" height="80" rx="7" fill="#e63322" stroke="#f5c542" stroke-width="3"/><circle cy="-8" r="11" fill="#f5c542"/><text y="-2" text-anchor="middle" fill="#8f0d0d" font-family="Ma Shan Zheng,serif" font-size="16">春</text></g><path d="M108 90 C90 138,100 174,140 174 C180 174,190 138,172 90Z" fill="#c91212" stroke="#ffe599" stroke-width="3"/><rect x="110" y="86" width="60" height="9" rx="4" fill="#f5c542"/><circle cx="140" cy="134" r="22" fill="#ffe999"/><text x="140" y="143" text-anchor="middle" fill="#a81212" font-family="Ma Shan Zheng,serif" font-size="28">福</text>`),
+  day2:base("#ffd1dc",`<path d="M22 82 Q88 34 164 54 T260 32" fill="none" stroke="#5c2824" stroke-width="6" stroke-linecap="round"/><g><circle cx="70" cy="56" r="12" fill="#ff9eb5"/><circle cx="132" cy="38" r="13" fill="#ff82a1"/><circle cx="192" cy="52" r="11" fill="#ffb3c6"/><circle cx="232" cy="42" r="12" fill="#ff8da8"/></g><path d="M92 112 C92 74,188 74,188 112" fill="none" stroke="#f5c542" stroke-width="7"/><path d="M80 112 H200 L188 174 H92Z" fill="#b86b2b" stroke="#f5c542" stroke-width="3"/><rect x="110" y="92" width="40" height="24" rx="4" fill="#d91e1e" stroke="#f5c542" stroke-width="2"/><rect x="146" y="98" width="28" height="18" rx="4" fill="#f5c542"/>`),
+  day3:base("#ffe999",`<path d="M178 44 A36 36 0 1 0 206 96 A26 26 0 1 1 178 44Z" fill="#ffe999"/><path d="M52 162 Q52 132 88 132 Q108 114 140 124 Q170 112 198 130 Q232 130 232 162 Q232 180 206 180 H78 Q52 180 52 162Z" fill="#fff5e0" stroke="#f5c542" stroke-width="3"/><path d="M108 140 Q152 126 212 146 L216 170 H108Z" fill="#b8255f" stroke="#f5c542" stroke-width="2"/><text x="142" y="102" fill="#ffe999" font-family="Ma Shan Zheng,serif" font-size="22">Zzz…</text>`),
+  day4:base("#ffb86c",`<path d="M140 52 C176 86,184 126,140 136 C96 126,104 86,140 52Z" fill="#ff5e1a"/><path d="M140 76 C160 100,164 124,140 132 C116 124,120 100,140 76Z" fill="#ffd147"/><ellipse cx="140" cy="138" rx="62" ry="16" fill="#7c2112" stroke="#f5c542" stroke-width="3"/><path d="M80 138 L88 172 Q140 188 192 172 L200 138Z" fill="#b83414" stroke="#f5c542" stroke-width="2.5"/><circle cx="58" cy="166" r="14" fill="#ff8822"/><circle cx="222" cy="166" r="14" fill="#ff8822"/>`),
+  day5:base("#ffe999",`<ellipse cx="140" cy="100" rx="40" ry="23" fill="#ffe57f" stroke="#b37400" stroke-width="3"/><path d="M64 112 Q140 148 216 112 C212 156,184 176,140 176 C96 176,68 156,64 112Z" fill="#f5c542" stroke="#fff3b0" stroke-width="3"/><text x="140" y="158" text-anchor="middle" fill="#6b3d00" font-family="Ma Shan Zheng,serif" font-size="28">招财</text><g fill="#f5c542" stroke="#7d4a00" stroke-width="2"><circle cx="58" cy="70" r="12"/><circle cx="222" cy="72" r="12"/></g>`),
+  day6:base("#88f0c8",`<rect x="62" y="40" width="156" height="62" rx="9" fill="#c91e1e" stroke="#f5c542" stroke-width="4"/><text x="140" y="82" text-anchor="middle" fill="#ffe999" font-family="Ma Shan Zheng,serif" font-size="34" letter-spacing="4">开市大吉</text><g stroke="#42d392" stroke-width="6" stroke-linecap="round"><line x1="82" y1="182" x2="82" y2="116"/><line x1="198" y1="182" x2="198" y2="116"/></g><g fill="#7bf1b8"><ellipse cx="66" cy="138" rx="14" ry="5" transform="rotate(-24 66 138)"/><ellipse cx="214" cy="148" rx="14" ry="5" transform="rotate(24 214 148)"/></g>`),
+  day7:base("#8ce4ff",`<path d="M60 108 H220 C212 160,184 178,140 178 C96 178,68 160,60 108Z" fill="#1b8bb0" stroke="#f5c542" stroke-width="3"/><ellipse cx="140" cy="108" rx="80" ry="20" fill="#e8fff6" stroke="#f5c542" stroke-width="3"/><g stroke-width="5" stroke-linecap="round" fill="none"><path d="M92 106 Q116 90 142 106 T190 104" stroke="#36b37e"/><path d="M100 112 Q128 96 156 110" stroke="#ff7a45"/><path d="M106 102 Q138 84 172 104" stroke="#ffd647"/></g><line x1="148" y1="34" x2="120" y2="102" stroke="#f5c542" stroke-width="4"/><line x1="164" y1="38" x2="136" y2="106" stroke="#ffe599" stroke-width="4"/>`),
+  day8:base("#a8d1ff",`<path d="M52 60 L88 46 L126 56 L162 46 L182 78 L220 74 L218 42" fill="none" stroke="#ffe599" stroke-width="2" stroke-dasharray="4 4"/><g fill="#fff5b8"><circle cx="52" cy="60" r="4.5"/><circle cx="88" cy="46" r="4.5"/><circle cx="126" cy="56" r="4.5"/><circle cx="162" cy="46" r="4.5"/><circle cx="220" cy="74" r="4.5"/></g><ellipse cx="140" cy="156" rx="76" ry="15" fill="#1e4d94"/><path d="M102 152 Q90 120 122 114 Q130 140 140 152Z" fill="#ff94b2"/><path d="M178 152 Q190 120 158 114 Q150 140 140 152Z" fill="#ff94b2"/><path d="M118 152 Q116 108 140 96 Q164 108 162 152Z" fill="#ffc4d6"/><path d="M140 108 C152 124,150 140,140 144 C130 140,128 124,140 108Z" fill="#ffd447"/>`),
+  day9:base("#ffe599",`<g transform="translate(140,86)"><path d="M-34 -32 Q0 -56 34 -32 L26 30 Q0 40 -26 30Z" fill="#ff8f2b" stroke="#fff0b3" stroke-width="3"/><circle cy="22" r="9" fill="#fffbe0"/><text y="2" text-anchor="middle" fill="#8f2400" font-family="Ma Shan Zheng,serif" font-size="22">愿</text></g><g transform="translate(72,118) scale(.5)"><path d="M-34 -32 Q0 -56 34 -32 L26 30 Q0 40 -26 30Z" fill="#ff6633" stroke="#fff0b3" stroke-width="3"/></g><g transform="translate(210,112) scale(.46)"><path d="M-34 -32 Q0 -56 34 -32 L26 30 Q0 40 -26 30Z" fill="#ffaa33" stroke="#fff0b3" stroke-width="3"/></g><path d="M36 180 Q76 148 114 166 Q148 140 182 166 Q218 150 246 180Z" fill="#fff4d6" stroke="#e2a83c" stroke-width="2"/>`),
+  day10:base("#f5d6a7",`<path d="M78 174 L100 96 Q140 62 182 96 L204 174Z" fill="#a18264" stroke="#f5c542" stroke-width="3.5"/><text x="140" y="138" text-anchor="middle" fill="#ffe999" font-family="Ma Shan Zheng,serif" font-size="34">安</text><path d="M88 170 Q62 118 86 62 M192 170 Q218 118 194 62" fill="none" stroke="#f5c542" stroke-width="4" stroke-linecap="round"/>`),
+  day11:base("#ffb8c6",`<path d="M94 100 Q84 142 100 170 H156 Q172 142 162 100 Q150 82 142 78 V60 H114 V78 Q106 82 94 100Z" fill="#f5c542" stroke="#fff2b8" stroke-width="3"/><circle cx="128" cy="132" r="16" fill="#b8253d"/><text x="128" y="139" text-anchor="middle" fill="#ffe999" font-family="Ma Shan Zheng,serif" font-size="20">欢</text><path d="M198 138 H234 L228 168 H204Z" fill="#fff5e0" stroke="#f5c542" stroke-width="2"/><line x1="216" y1="168" x2="216" y2="178" stroke="#f5c542" stroke-width="4"/>`),
+  day12:base("#ffd29d",`<line x1="34" y1="44" x2="246" y2="44" stroke="#f5c542" stroke-width="6"/><line x1="52" y1="44" x2="52" y2="180" stroke="#d49a2a" stroke-width="5"/><line x1="228" y1="44" x2="228" y2="180" stroke="#d49a2a" stroke-width="5"/><ellipse cx="94" cy="98" rx="20" ry="26" fill="#ff5e3a" stroke="#ffe599" stroke-width="2"/><polygon points="140,76 164,98 158,134 122,134 116,98" fill="#f5c542" stroke="#fff3c4" stroke-width="2"/><text x="140" y="114" text-anchor="middle" fill="#a81d1d" font-family="Ma Shan Zheng,serif" font-size="20">灯</text><ellipse cx="186" cy="98" rx="20" ry="26" fill="#e63e62" stroke="#ffe599" stroke-width="2"/>`),
+  day13:base("#ffe599",`<path d="M24 72 Q140 26 256 72 L242 86 Q140 50 38 86Z" fill="#630c12" stroke="#f5c542" stroke-width="2.5"/><ellipse cx="140" cy="122" rx="42" ry="40" fill="#ff3b2f" stroke="#ffe999" stroke-width="3"/><text x="140" y="132" text-anchor="middle" fill="#fff2b8" font-family="Ma Shan Zheng,serif" font-size="34">明</text><path d="M134 164 L130 190 M140 164 L140 194 M146 164 L150 190" stroke="#f5c542" stroke-width="3"/>`),
+  day14:base("#d8b4fe",`<ellipse cx="140" cy="80" rx="52" ry="42" fill="#9c27b0" stroke="#ffe599" stroke-width="3"/><text x="140" y="90" text-anchor="middle" fill="#ffe999" font-family="Ma Shan Zheng,serif" font-size="32">谜</text><g transform="translate(140,122)"><rect x="-48" y="0" width="22" height="52" rx="3" fill="#e63946" stroke="#f5c542" stroke-width="2"/><rect x="-11" y="2" width="22" height="58" rx="3" fill="#ffd166" stroke="#8f1212" stroke-width="2"/><rect x="26" y="0" width="22" height="52" rx="3" fill="#e63946" stroke="#f5c542" stroke-width="2"/><text y="38" text-anchor="middle" fill="#8f1212" font-family="Ma Shan Zheng,serif" font-size="20">猜</text></g>`),
+  day15:base("#fff2b8",`<circle cx="140" cy="82" r="46" fill="#ffe999"/><ellipse cx="58" cy="64" rx="13" ry="17" fill="#ff5733" stroke="#ffe999" stroke-width="1.5"/><ellipse cx="222" cy="64" rx="13" ry="17" fill="#ff3b5c" stroke="#ffe999" stroke-width="1.5"/><path d="M68 126 H212 C204 172,180 186,140 186 C100 186,76 172,68 126Z" fill="#c91f1f" stroke="#f5c542" stroke-width="3"/><ellipse cx="140" cy="126" rx="72" ry="16" fill="#fff8e6" stroke="#f5c542" stroke-width="2"/><circle cx="110" cy="122" r="16" fill="#fffdf8"/><circle cx="140" cy="115" r="18" fill="#fffdf8"/><circle cx="170" cy="122" r="16" fill="#fffdf8"/><text x="140" y="166" text-anchor="middle" fill="#ffe999" font-family="Ma Shan Zheng,serif" font-size="24" letter-spacing="3">团圆</text>`)
+ };
+ return M[id]||M.chuxi;
+}
+
+const $=id=>document.getElementById(id);
+let lang=localStorage.getItem("cny27_lang")==="en"?"en":"zh";
+let reg=localStorage.getItem("cny27_reg")||"north";
+if(!["north","jiangnan","lingnan","southwest"].includes(reg))reg="north";
+let idx=0,cIdx=0,rIdx=0,pTheme="crimson",sndOn=false,actx=null;
+let stamps=new Set(JSON.parse(localStorage.getItem("cny27_st")||"[]"));
+const tr=()=>UI[lang];
+
+const D=d=>lang==="zh"?{lun:d[7],sol:d[8],sd:d[9],sc:d[10],tit:d[11],cn:d[12],rhy:d[13],dsc:d[14],yi:d[15],ji:d[16],fd:d[17],bl:d[18],at:d[19],reg:d[33]}:{lun:d[20],sol:d[21],sd:d[22],sc:d[23],tit:d[24],cn:d[25],rhy:d[26],dsc:d[27],yi:d[28],ji:d[29],fd:d[30],bl:d[31],at:d[32],reg:d[34]};
+
+const PENTA=[523.25,587.33,659.25,783.99,880,1046.5];
+function chime(i=null){
+ if(!sndOn)return;
+ try{
+  if(!actx)actx=new(AudioContext||webkitAudioContext)();
+  if(actx.state==="suspended")actx.resume();
+  const o=actx.createOscillator(),g=actx.createGain();
+  o.type="triangle";o.frequency.value=PENTA[i===null?Math.floor(Math.random()*6):i%6];
+  g.gain.setValueAtTime(.001,actx.currentTime);
+  g.gain.exponentialRampToValueAtTime(.13,actx.currentTime+.02);
+  g.gain.exponentialRampToValueAtTime(.0001,actx.currentTime+.55);
+  o.connect(g);g.connect(actx.destination);o.start();o.stop(actx.currentTime+.58);
+ }catch(e){}
+}
+
+let tt;function toast(m){const e=$("toast");e.textContent=m;e.classList.add("show");clearTimeout(tt);tt=setTimeout(()=>e.classList.remove("show"),2600)}
+
+function cstToday(){
+ const c=new Date(Date.now()+new Date().getTimezoneOffset()*60000+8*3600000);
+ return `${c.getFullYear()}-${String(c.getMonth()+1).padStart(2,"0")}-${String(c.getDate()).padStart(2,"0")}`;
+}
+function todayIdx(){return DAYS.findIndex(d=>d[1]===cstToday())}
+function locateToday(msg=true){
+ const i=todayIdx(),ts=cstToday();
+ if(i>=0){pick(i);if(msg){const x=D(DAYS[i]);toast(tr().lin(x.lun,x.sc))}}
+ else if(ts<DAYS[0][1]){pick(0);if(msg)toast(tr().lbf(Math.max(1,Math.ceil((new Date("2027-02-05T00:00:00+08:00")-Date.now())/864e5))))}
+ else{pick(15);if(msg)toast(tr().laf)}
+}
+
+function updateCD(){
+ const t1=new Date("2027-02-06T00:00:00+08:00").getTime(),t2=new Date("2027-02-21T00:00:00+08:00").getTime(),n=Date.now(),T=tr();
+ if(n<t1){
+  const df=t1-n,u=T.cdu;
+  $("cd-lbl").innerHTML=T.cdb;
+  $("cd-nums").innerHTML=[[Math.floor(df/864e5),u[0]],[Math.floor(df%864e5/36e5),u[1]],[Math.floor(df%36e5/6e4),u[2]],[Math.floor(df%6e4/1e3),u[3]]].map(([v,k])=>`<div class="cdu"><strong>${String(v).padStart(2,"0")}</strong><span>${k}</span></div>`).join("");
+ }else if(n<=t2){$("cd-lbl").innerHTML=T.cdd;$("cd-nums").innerHTML=`<strong style="color:#ffe999">${T.cdt}</strong>`}
+ else{$("cd-lbl").innerHTML=T.cda;$("cd-nums").innerHTML=`<strong style="color:#ffe999">${T.cat}</strong>`}
+}
+setInterval(updateCD,1000);
+
+function renderRegion(){
+ const d=DAYS[idx],x=D(d),T=tr();
+ $("rtabs").innerHTML=["north","jiangnan","lingnan","southwest"].map(k=>`<button class="rtab ${k===reg?"act":""}" data-r="${k}">${T.rg[k]}</button>`).join("");
+ $("rtabs").querySelectorAll("button").forEach(b=>b.onclick=()=>{reg=b.dataset.r;localStorage.setItem("cny27_reg",reg);chime(2);renderRegion()});
+ $("r-custom").textContent=x.reg[reg][0];$("r-food").textContent=x.reg[reg][1];
+}
+
+function renderLists(){
+ const st=$("strip"),sg=$("sgrid"),ti=todayIdx(),T=tr();
+ st.innerHTML="";sg.innerHTML="";
+ DAYS.forEach((d,i)=>{
+  const x=D(d),ok=stamps.has(d[0]);
+  const b=document.createElement("button");
+  b.className="dtab"+(i===idx?" act":"");b.style.setProperty("--tc",d[3]);
+  b.innerHTML=`${i===ti?`<span class="tdot">${T.td}</span>`:""}<span class="ln">${x.lun}</span><span class="sd">${x.sd}</span><span class="cs">${x.sc}</span>${ok?`<span class="sdot">${d[2]}</span>`:""}`;
+  b.onclick=()=>pick(i);st.appendChild(b);
+  const c=document.createElement("button");
+  c.className="scell"+(ok?" on":"");
+  const sl=lang==="en"?(i===0?"Eve":"D"+i):x.lun.replace("正月","");
+  c.innerHTML=ok?`<span class="ch">${d[2]}</span><span>${sl}</span>`:`<span>○</span><span>${sl}</span>`;
+  c.onclick=()=>{pick(i);$("stage").scrollIntoView({behavior:"smooth",block:"center"})};
+  sg.appendChild(c);
+ });
+ $("p-txt").textContent=T.pf(stamps.size);$("p-bar").style.width=(stamps.size/16*100)+"%";
+}
+
+function pick(i,snd=true){
+ idx=(i+16)%16;const d=DAYS[idx],x=D(d),T=tr();if(snd)chime(idx);
+ document.documentElement.style.setProperty("--bg1",d[4]);
+ document.documentElement.style.setProperty("--bg2",d[5]);
+ document.documentElement.style.setProperty("--acc",d[3]);
+ document.documentElement.style.setProperty("--glow",d[3]+"66");
+ $("stage").style.setProperty("--sc",d[3]);
+ $("s-idx").textContent=T.idx(idx+1);$("s-cname").textContent=x.cn;
+ $("s-svg").innerHTML=getSVG(d[0]);$("s-rhyme").textContent=x.rhy;
+ $("s-lunar").textContent=x.lun;$("s-solar").textContent=x.sol;
+ $("s-title").textContent=x.tit;$("s-desc").textContent=x.dsc;
+ $("s-food").textContent=x.fd;$("s-bless").textContent=T.bp+x.bl;
+ $("s-yj").innerHTML=x.yi.map(t=>`<span class="tg y">${T.yi}${t}</span>`).join("")+x.ji.map(t=>`<span class="tg j">${T.ji}${t}</span>`).join("");
+ $("b-act").textContent=x.at;
+ const sb=$("b-stamp"),ok=stamps.has(d[0]);sb.classList.toggle("done",ok);sb.textContent=ok?T.st1(d[2]):T.st0(d[2]);
+ renderRegion();renderLists();
+ const act=$("strip").children[idx];if(act)act.scrollIntoView({behavior:"smooth",inline:"center",block:"nearest"});
+}
+
+function renderCouplet(){
+ const c=COUPLETS[cIdx];
+ $("cp-h").textContent=c[0];$("cp-s").textContent=c[1];$("cp-x").textContent=c[2];
+ $("cp-e").style.display=lang==="en"?"block":"none";$("cp-e").textContent=`"${c[3]}"`;
+}
+
+function applyLang(){
+ const T=tr();document.documentElement.lang=lang==="en"?"en":"zh-CN";document.title=T.title;
+ $("u-brand").textContent=T.brand;$("b-poster").textContent=T.poster;$("b-fortune").textContent=T.fort;
+ $("b-rp").textContent=T.rp;$("b-fw").textContent=T.fw;$("b-snd").textContent=sndOn?T.son:T.soff;
+ $("b-lang").textContent=T.lang;$("u-hbadge").textContent=T.hb;$("u-htitle").textContent=T.ht;
+ $("u-hsub").textContent=T.hs;$("u-svgtag").textContent=T.st;$("u-htip").textContent=T.tip;
+ $("u-plbl").textContent=T.pl;$("u-tltitle").textContent=T.tlt;$("b-today").textContent=T.loc;
+ $("u-rtitle").textContent=T.rt;$("u-rc").textContent=T.rc;$("u-rf").textContent=T.rf;
+ $("u-yj").textContent=T.yj;$("u-fd").textContent=T.fd;$("u-swtitle").textContent=T.swt;
+ $("u-swdesc").textContent=T.swd;$("b-rst").textContent=T.rst;$("u-cptitle").textContent=T.cpt;
+ $("b-swap").textContent=T.swp;$("u-foot").textContent=T.ft;$("u-pmt").textContent=T.pmt;
+ $("u-ls").textContent=T.ls;$("u-lr").textContent=T.lr;$("u-lp").textContent=T.lp;
+ $("u-lw").textContent=T.lw;$("u-lt").textContent=T.lt;$("b-dl").textContent=T.dl;$("u-ptip").textContent=T.ptip;
+ $("sws").querySelectorAll(".sw").forEach(b=>b.textContent=T.sw[b.dataset.t]);
+ const sel=$("in-p"),pi=Math.max(0,sel.selectedIndex);
+ sel.innerHTML=PRESETS[lang].map((p,i)=>`<option value="${i}">${p[0]}</option>`).join("");
+ sel.selectedIndex=Math.min(pi,PRESETS[lang].length-1);
+ $("in-w").value=PRESETS[lang][sel.selectedIndex][3];
+ if($("in-s").value===UI.zh.ds||$("in-s").value===UI.en.ds)$("in-s").value=T.ds;
+ if($("in-r").value===UI.zh.dr||$("in-r").value===UI.en.dr)$("in-r").value=T.dr;
+ renderCouplet();updateCD();pick(idx,false);if($("pbk").classList.contains("open"))drawPoster();
+}
+
+let mAct=null;
+function openM(t,v,b,p,e,bt,fn,shk=false){
+ $("mt").textContent=t;$("mv").textContent=v;$("mv").classList.toggle("shake",shk);
+ $("mb").textContent=b;$("mp").innerHTML=p.replace(/\n/g,"<br>");$("me").textContent=e;
+ $("ma").textContent=bt;mAct=fn||closeM;$("mbk").classList.add("open");
+}
+const closeM=()=>{$("mbk").classList.remove("open");$("mv").classList.remove("shake")};
+$("mcls").onclick=closeM;$("mbk").onclick=e=>{if(e.target===$("mbk"))closeM()};$("ma").onclick=()=>mAct&&mAct();
+
+// ===== 定制 2027 羊年贺岁海报 Canvas 900x1360 =====
+const pcvs=$("pcvs"),px=pcvs.getContext("2d");
+function drawWrap(c,txt,x,y,mw,lh){
+ const latin=/[a-zA-Z]{4,}/.test(txt),arr=latin?txt.split(/\s+/):[...txt],lines=[];let cur="";
+ for(const t of arr){
+  const nx=latin?(cur?cur+" "+t:t):cur+t;
+  if(c.measureText(nx).width>mw&&cur){lines.push(cur);cur=t}else cur=nx;
+ }
+ if(cur)lines.push(cur);
+ const sy=y-((lines.length-1)*lh)/2;
+ lines.forEach((l,i)=>c.fillText(l,x,sy+i*lh));
+}
+function drawPoster(){
+ const W=900,H=1360,th=THEMES[pTheme],ps=PRESETS[lang][$("in-p").selectedIndex||0];
+ const s=$("in-s").value.trim()||tr().ds,r=$("in-r").value.trim(),w=$("in-w").value.trim()||ps[3];
+ const bg=px.createLinearGradient(0,0,W,H);bg.addColorStop(0,th[0]);bg.addColorStop(.52,th[1]);bg.addColorStop(1,th[0]);
+ px.fillStyle=bg;px.fillRect(0,0,W,H);
+ const rg=px.createRadialGradient(W/2,510,30,W/2,510,500);rg.addColorStop(0,th[2]);rg.addColorStop(1,"rgba(0,0,0,0)");
+ px.fillStyle=rg;px.fillRect(0,0,W,H);
+ px.strokeStyle="#f5c542";px.lineWidth=6;px.strokeRect(36,36,W-72,H-72);
+ px.lineWidth=2;px.strokeStyle="rgba(255,233,153,.65)";px.strokeRect(52,52,W-104,H-104);
+ [140,W-140].forEach(lx=>{px.strokeStyle="#f5c542";px.lineWidth=3;px.beginPath();px.moveTo(lx,52);px.lineTo(lx,108);px.stroke();px.fillStyle="#dc2626";px.beginPath();px.ellipse(lx,150,32,40,0,0,Math.PI*2);px.fill();px.stroke();px.fillStyle="#f5c542";px.fillRect(lx-14,104,28,8);px.fillRect(lx-14,188,28,8)});
+ px.textAlign="center";px.textBaseline="middle";
+ px.fillStyle="rgba(245,197,66,.2)";px.strokeStyle="#f5c542";px.lineWidth=2;
+ px.beginPath();px.roundRect(W/2-190,96,380,48,24);px.fill();px.stroke();
+ px.fillStyle="#fff1b8";px.font='bold 25px "Noto Serif SC",Georgia,serif';
+ px.fillText(lang==="en"?"✦ 2027 YEAR OF THE GOAT ✦":"✦ 2027 · 丁未羊年 · 新春贺禧 ✦",W/2,121);
+ px.font=lang==="en"?'bold 84px "Noto Serif SC",Georgia,serif':'114px "Ma Shan Zheng","Noto Serif SC",serif';
+ px.fillText(ps[1],W/2,258);
+ px.fillStyle="#f5c542";px.font=lang==="en"?'600 36px "Noto Serif SC",Georgia,serif':'52px "Ma Shan Zheng","Noto Serif SC",serif';
+ px.fillText(ps[2],W/2,340);
+ // 吉羊圆形徽章
+ px.save();px.translate(W/2,566);px.scale(1.28,1.28);
+ px.fillStyle="#8c1016";px.strokeStyle="#f5c542";px.lineWidth=6;px.beginPath();px.arc(0,0,108,0,Math.PI*2);px.fill();px.stroke();
+ px.strokeStyle="#f5c542";px.lineWidth=18;px.lineCap="round";
+ px.beginPath();px.moveTo(-42,-46);px.bezierCurveTo(-88,-72,-100,-28,-72,-12);px.stroke();
+ px.beginPath();px.moveTo(42,-46);px.bezierCurveTo(88,-72,100,-28,72,-12);px.stroke();
+ px.fillStyle="#fffaf0";px.strokeStyle="#e2bd82";px.lineWidth=2.5;
+ [[-36,72,30],[0,76,34],[36,72,30]].forEach(([a,b,c])=>{px.beginPath();px.arc(a,b,c,0,Math.PI*2);px.fill();px.stroke()});
+ px.fillStyle="#d11b1b";px.strokeStyle="#f5c542";px.lineWidth=3;
+ px.beginPath();px.moveTo(-54,52);px.quadraticCurveTo(0,78,54,52);px.lineTo(48,76);px.quadraticCurveTo(0,96,-48,76);px.closePath();px.fill();px.stroke();
+ px.fillStyle="#f5c542";px.beginPath();px.arc(0,72,12,0,Math.PI*2);px.fill();
+ px.fillStyle="#fffcf5";px.beginPath();px.ellipse(0,4,56,52,0,0,Math.PI*2);px.fill();
+ [[-28,-46,20],[0,-56,24],[28,-46,20]].forEach(([a,b,c])=>{px.beginPath();px.arc(a,b,c,0,Math.PI*2);px.fill()});
+ px.fillStyle="#d92626";px.beginPath();px.moveTo(0,-28);px.lineTo(5,-20);px.lineTo(0,-12);px.lineTo(-5,-20);px.closePath();px.fill();
+ px.strokeStyle="#4a2117";px.lineWidth=4.5;
+ px.beginPath();px.moveTo(-30,4);px.quadraticCurveTo(-20,-6,-10,4);px.moveTo(10,4);px.quadraticCurveTo(20,-6,30,4);px.stroke();
+ px.fillStyle="rgba(255,140,140,.65)";px.beginPath();px.ellipse(-34,18,12,7,0,0,Math.PI*2);px.ellipse(34,18,12,7,0,0,Math.PI*2);px.fill();
+ px.strokeStyle="#7d251e";px.lineWidth=3;px.beginPath();px.moveTo(-12,30);px.quadraticCurveTo(0,42,12,30);px.stroke();
+ px.restore();
+ // 祝福语卷轴
+ px.fillStyle=th[3];px.strokeStyle="#f5c542";px.lineWidth=3;px.beginPath();px.roundRect(96,795,W-192,310,26);px.fill();px.stroke();
+ if(r){px.textAlign="left";px.fillStyle="#f5c542";px.font='bold 29px "Noto Serif SC",Georgia,serif';px.fillText(lang==="en"?`To ${r}:`:`敬启 · ${r}：`,138,856)}
+ px.textAlign="center";px.fillStyle="#fff8e8";px.font='36px "Noto Serif SC",Georgia,serif';
+ drawWrap(px,w,W/2,r?968:950,W-260,54);
+ px.textAlign="right";px.fillStyle="#fff1b8";px.font='bold 32px "Noto Serif SC",Georgia,serif';
+ px.fillText(lang==="en"?`From ${s} · 2027`:`${s}  恭贺新春`,W-194,1188);
+ px.fillStyle="#c91f1f";px.strokeStyle="#fff1b8";px.lineWidth=3;px.beginPath();px.roundRect(W-170,1152,72,72,10);px.fill();px.stroke();
+ px.textAlign="center";px.fillStyle="#fff1b8";px.font='bold 26px "Ma Shan Zheng","Noto Serif SC",serif';
+ px.fillText("丁未",W-134,1175);px.fillText("吉羊",W-134,1205);
+ px.textAlign="left";px.fillStyle="rgba(255,233,153,.86)";px.font='23px "Noto Serif SC",Georgia,serif';
+ px.fillText(lang==="en"?"Lunar New Year · Feb 6, 2027":"正月初一 · 2027年2月6日",102,1188);
+ px.textAlign="center";px.fillStyle="rgba(255,233,153,.66)";px.font='21px "Noto Serif SC",Georgia,serif';
+ px.fillText(lang==="en"?"2027 Year of the Goat · Interactive Festive Scroll":"2027 丁未羊年 · 新春民俗交互画卷",W/2,1268);
+}
+
+$("b-poster").onclick=()=>{$("pbk").classList.add("open");chime(3);drawPoster()};
+$("pcls").onclick=()=>$("pbk").classList.remove("open");
+$("pbk").onclick=e=>{if(e.target===$("pbk"))$("pbk").classList.remove("open")};
+$("in-p").onchange=()=>{$("in-w").value=PRESETS[lang][$("in-p").selectedIndex||0][3];drawPoster()};
+["in-s","in-r","in-w"].forEach(k=>$(k).oninput=drawPoster);
+$("sws").querySelectorAll(".sw").forEach(b=>b.onclick=()=>{pTheme=b.dataset.t;$("sws").querySelectorAll(".sw").forEach(x=>x.classList.toggle("act",x===b));drawPoster()});
+$("b-dl").onclick=()=>{drawPoster();const a=document.createElement("a");a.download=`2027-goat-greeting.png`;a.href=pcvs.toDataURL("image/png");a.click();chime(5);burst(innerWidth/2,innerHeight*.3);toast(tr().dlok)};
+
+// ===== 绑定交互 =====
+$("b-prev").onclick=()=>pick(idx-1);$("b-next").onclick=()=>pick(idx+1);
+$("b-today").onclick=()=>locateToday(true);$("cdbox").onclick=()=>locateToday(true);
+$("b-lang").onclick=()=>{lang=lang==="zh"?"en":"zh";localStorage.setItem("cny27_lang",lang);chime(4);applyLang()};
+$("b-snd").onclick=()=>{sndOn=!sndOn;$("b-snd").classList.toggle("on",sndOn);$("b-snd").textContent=sndOn?tr().son:tr().soff;if(sndOn){chime(4);toast(tr().sndok)}};
+$("b-swap").onclick=()=>{cIdx=(cIdx+1)%COUPLETS.length;chime(cIdx);renderCouplet();toast(tr().cpo(COUPLETS[cIdx][0]))};
+$("b-fw").onclick=()=>{chime(5);finale();toast(tr().fwo)};
+$("b-rst").onclick=()=>{stamps.clear();localStorage.setItem("cny27_st","[]");pick(idx,false);toast(tr().rstok)};
+$("b-stamp").onclick=()=>{
+ const d=DAYS[idx],x=D(d),T=tr();
+ if(stamps.has(d[0])){toast(T.has(x.lun,d[2]));return}
+ stamps.add(d[0]);localStorage.setItem("cny27_st",JSON.stringify([...stamps]));
+ chime(5);burst(innerWidth/2,innerHeight*.4);pick(idx,false);toast(T.got(stamps.size,d[2]));
+ if(stamps.size===16)setTimeout(()=>{finale();openM(T.adt,"福",T.adb,T.adp,T.ade,T.adbtn,()=>{finale();closeM()})},400);
+};
+$("b-act").onclick=()=>{
+ const d=DAYS[idx],fx=d[6],T=tr();chime();
+ if(fx==="fireworks")for(let i=0;i<4;i++)setTimeout(()=>burst(rnd(.18,.82)*innerWidth,rnd(.18,.5)*innerHeight),i*220);
+ else if(fx==="redpackets")rain("rp",22);
+ else if(fx==="coins")rain("coin",28);
+ else if(fx==="petals")rain("petal",30);
+ else if(fx==="lanterns")sky(10);
+ else if(fx==="grandfinale")finale();
+ else if(fx==="riddle"){
+  const R=()=>RIDDLES[rIdx++%RIDDLES.length];
+  const r=R();
+  openM(T.rdt,"谜",T.rdb,lang==="zh"?r[0]:r[2],lang==="zh"?r[1]:r[3],T.rdn,()=>{const n=R();$("mp").innerHTML=lang==="zh"?n[0]:n[2];$("me").textContent=lang==="zh"?n[1]:n[3];chime()});
+ }
+ toast(lang==="zh"?`${d[10]} · 吉祥如意！`:`${d[23]} · Best Wishes!`);
+};
+$("b-fortune").onclick=()=>{
+ const T=tr();chime(2);openM(T.ftt,"签",T.ftb,T.ftp,T.fte,T.ftw,()=>{},true);
+ setTimeout(()=>{const f=FORTUNES[Math.floor(Math.random()*FORTUNES.length)],o=lang==="zh"?0:3;chime(4);$("mv").classList.remove("shake");$("mv").textContent="吉";$("mb").textContent=f[o];$("mp").innerHTML=f[o+1].replace(/\n/g,"<br>");$("me").textContent=f[o+2];$("ma").textContent=T.fta;mAct=()=>{burst(innerWidth/2,innerHeight*.35);closeM()}},750);
+};
+$("b-rp").onclick=()=>{
+ const T=tr(),p=RPS[Math.floor(Math.random()*RPS.length)],o=lang==="zh"?0:3;
+ chime(3);rain("rp",16);openM(T.rpt,"福",p[o],p[o+1],p[o+2],T.rpa,closeM);
+};
+onkeydown=e=>{if($("mbk").classList.contains("open")||$("pbk").classList.contains("open")){if(e.key==="Escape"){closeM();$("pbk").classList.remove("open")}return}if(e.key==="ArrowLeft")pick(idx-1);if(e.key==="ArrowRight")pick(idx+1)};
+
+// ===== Canvas 特效 =====
+const cvs=$("fx"),ctx=cvs.getContext("2d");let W=0,H=0;
+const rsz=()=>{W=cvs.width=innerWidth;H=cvs.height=innerHeight};rsz();onresize=rsz;
+const rnd=(a,b)=>a+Math.random()*(b-a),pts=[],fl=[],lt=[];
+const amb=Array.from({length:30},()=>({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:rnd(1.2,3),vy:rnd(-.3,-.08),vx:rnd(-.15,.15),a:rnd(.25,.75)}));
+const cols=["#ffe999","#ff5e3a","#f5c542","#ff8fab","#6ef2c2","#fff3d1"];
+function burst(x,y){const c=cols[Math.floor(Math.random()*cols.length)];for(let i=0;i<38;i++){const a=Math.PI*2*i/38+rnd(-.08,.08),sp=rnd(1.8,5.4);pts.push({x,y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,a:1,d:rnd(.015,.028),r:rnd(2,4),c:i%3?c:"#fff7d1"})}}
+function rain(t,n){for(let i=0;i<n;i++)fl.push({t,x:rnd(20,W-20),y:rnd(-H*.5,-20),vx:rnd(-1,1),vy:t==="petal"?rnd(1.5,2.8):rnd(3.2,5.5),r:rnd(0,6.28),vr:rnd(-.06,.06),s:t==="petal"?rnd(8,12):rnd(17,24)})}
+function sky(n){for(let i=0;i<n;i++)lt.push({x:rnd(40,W-40),y:H+rnd(10,240),vx:rnd(-.4,.4),vy:rnd(-1.7,-.9),sc:rnd(.65,1.15)})}
+function finale(){sky(7);for(let i=0;i<5;i++)setTimeout(()=>burst(rnd(.15,.85)*W,rnd(.18,.48)*H),i*230)}
+document.addEventListener("click",e=>{if(e.target.closest("button,input,textarea,select,.mcard,.dtab,.scell,.cdbox"))return;burst(e.clientX,e.clientY);chime()});
+(function loop(){
+ ctx.clearRect(0,0,W,H);
+ for(const p of amb){p.x+=p.vx;p.y+=p.vy;if(p.y<-10){p.y=H+10;p.x=Math.random()*W}ctx.globalAlpha=p.a;ctx.fillStyle="#ffe599";ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill()}
+ for(let i=pts.length-1;i>=0;i--){const p=pts[i];p.x+=p.vx;p.y+=p.vy;p.vy+=.06;p.vx*=.985;p.a-=p.d;if(p.a<=0){pts.splice(i,1);continue}ctx.globalAlpha=p.a;ctx.fillStyle=p.c;ctx.beginPath();ctx.arc(p.x,p.y,p.r,0,Math.PI*2);ctx.fill()}
+ for(let i=fl.length-1;i>=0;i--){const f=fl[i];f.x+=f.vx+Math.sin(f.y*.02)*.6;f.y+=f.vy;f.r+=f.vr;if(f.y>H+40){fl.splice(i,1);continue}ctx.save();ctx.translate(f.x,f.y);ctx.rotate(f.r);ctx.globalAlpha=.94;
+  if(f.t==="rp"){ctx.fillStyle="#d91e1e";ctx.strokeStyle="#f5c542";ctx.lineWidth=2;ctx.fillRect(-f.s*.4,-f.s*.55,f.s*.8,f.s*1.1);ctx.strokeRect(-f.s*.4,-f.s*.55,f.s*.8,f.s*1.1);ctx.fillStyle="#f5c542";ctx.beginPath();ctx.arc(0,-f.s*.12,f.s*.18,0,Math.PI*2);ctx.fill()}
+  else if(f.t==="coin"){ctx.fillStyle="#f5c542";ctx.strokeStyle="#fff1a8";ctx.lineWidth=2;ctx.beginPath();ctx.ellipse(0,0,f.s*.5,f.s*.32,0,0,Math.PI*2);ctx.fill();ctx.stroke()}
+  else{ctx.fillStyle="#ff9ebb";ctx.beginPath();ctx.ellipse(0,0,f.s,f.s*.5,0,0,Math.PI*2);ctx.fill()}
+  ctx.restore()}
+ for(let i=lt.length-1;i>=0;i--){const l=lt[i];l.x+=l.vx+Math.sin(l.y*.015)*.35;l.y+=l.vy;if(l.y<-80){lt.splice(i,1);continue}ctx.save();ctx.translate(l.x,l.y);ctx.scale(l.sc,l.sc);ctx.globalAlpha=.95;const g=ctx.createRadialGradient(0,6,2,0,0,26);g.addColorStop(0,"#fff8c4");g.addColorStop(.55,"#ff8b2b");g.addColorStop(1,"#b83610");ctx.fillStyle=g;ctx.beginPath();ctx.moveTo(-16,-18);ctx.quadraticCurveTo(0,-28,16,-18);ctx.lineTo(13,18);ctx.quadraticCurveTo(0,23,-13,18);ctx.closePath();ctx.fill();ctx.fillStyle="#fff9d6";ctx.beginPath();ctx.arc(0,13,4,0,Math.PI*2);ctx.fill();ctx.restore()}
+ ctx.globalAlpha=1;requestAnimationFrame(loop);
+})();
+
+// ===== 启动（自动定位今日习俗）=====
+const ti=todayIdx();if(ti>=0)idx=ti;
+applyLang();
+if(ti>=0){const x=D(DAYS[ti]);setTimeout(()=>toast(tr().lin(x.lun,x.sc)),450)}
+setTimeout(()=>{burst(W*.22,H*.24);burst(W*.78,H*.22)},650);
+})();
+</script>
+</body>
+</html>
