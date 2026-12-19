@@ -1,0 +1,558 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#a82420">
+  <title>新岁手记 · 2027 羊年春节</title>
+  <style>
+    :root {
+      --paper: #f6f0e4;
+      --paper-deep: #ece2d0;
+      --ink: #2f2921;
+      --muted: #746c5e;
+      --red: #a7221d;
+      --red-dark: #761c1c;
+      --red-bright: #c73c29;
+      --gold: #d5ad64;
+      --green: #345446;
+      --line: rgba(72, 52, 34, .16);
+      --serif: "Noto Serif SC", "Songti SC", "STSong", serif;
+      --sans: "DM Sans", "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font-family: var(--sans); }
+    button, input { font: inherit; }
+    button { cursor: pointer; }
+    .shell { width: min(1320px, calc(100% - 72px)); margin: auto; }
+    .topbar { height: 82px; display:flex; align-items:center; justify-content:space-between; gap:24px; border-bottom:1px solid var(--line); }
+    .brand { display:flex; align-items:center; gap:12px; text-decoration:none; color:var(--ink); }
+    .brand-seal { width:38px; height:38px; display:grid; place-items:center; border-radius:50%; color:#f7e9cc; background:var(--red); font:600 19px var(--serif); box-shadow:inset 0 0 0 1px rgba(255,238,200,.55); }
+    .brand-name { font:600 17px var(--serif); letter-spacing:.1em; }
+    .brand-caption { margin-left:2px; color:var(--muted); font-size:10px; letter-spacing:.13em; text-transform:uppercase; }
+    .nav { display:flex; align-items:center; gap:34px; }
+    .nav a { font-size:12px; text-decoration:none; color:#554c40; transition:color .2s; }
+    .nav a:hover { color:var(--red); }
+    .header-actions { display:flex; align-items:center; gap:12px; }
+    .year-tag { padding:9px 12px; border:1px solid var(--line); border-radius:999px; color:#746448; font-size:11px; letter-spacing:.08em; }
+    .lang-button { border:0; background:transparent; color:var(--red); font-size:12px; font-weight:700; letter-spacing:.06em; padding:10px 2px 10px 8px; }
+    .hero { min-height:594px; margin:28px 0 0; position:relative; overflow:hidden; display:grid; grid-template-columns: .95fr 1.05fr; border-radius:5px; background:radial-gradient(ellipse at 88% 24%, rgba(203,72,49,.38), transparent 37%), linear-gradient(117deg,#741b1b 4%,#92231e 57%,#b33224 100%); color:#faeed8; }
+    .hero:before { content:""; position:absolute; inset:0; opacity:.15; pointer-events:none; background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.27'/%3E%3C/svg%3E"); mix-blend-mode:screen; }
+    .hero-copy { padding:64px 0 54px 68px; position:relative; z-index:2; align-self:center; }
+    .hero-kicker { display:flex; align-items:center; gap:12px; color:#e7c994; font-size:11px; letter-spacing:.18em; text-transform:uppercase; }
+    .hero-kicker:before { content:""; width:30px; height:1px; background:var(--gold); }
+    .hero h1 { margin:28px 0 14px; font:500 clamp(44px,5.2vw,70px)/1.24 var(--serif); letter-spacing:.08em; }
+    .hero-description { max-width:425px; color:#f2dcc0; font:400 14px/1.9 var(--serif); letter-spacing:.05em; }
+    .count-wrap { margin-top:32px; display:flex; align-items:flex-end; gap:18px; }
+    .count-caption { padding-bottom:8px; color:#e7c994; font-size:11px; letter-spacing:.13em; }
+    .count { display:flex; align-items:baseline; gap:7px; font:400 39px/1 var(--serif); letter-spacing:.06em; }
+    .count span { font:500 11px var(--sans); color:#e9c9a0; letter-spacing:.04em; margin-right:5px; }
+    .hero-bottom { margin-top:34px; display:flex; align-items:center; gap:20px; }
+    .hero-cta { border:1px solid #e8cb94; border-radius:999px; color:#f8ebd2; background:transparent; padding:12px 20px; text-decoration:none; font:500 12px var(--serif); letter-spacing:.07em; transition:.2s; }
+    .hero-cta:hover { background:#f4e4c4; color:var(--red-dark); }
+    .hero-date { color:#e8cfa8; font-size:10px; letter-spacing:.13em; }
+    .hero-art { align-self:stretch; min-height:540px; position:relative; }
+    .hero-art svg { position:absolute; width:100%; height:100%; inset:0; }
+    .art-note { position:absolute; right:45px; top:40px; writing-mode:vertical-rl; color:#f0d7a8; font:400 14px var(--serif); letter-spacing:.32em; }
+    .art-stamp { position:absolute; right:85px; bottom:39px; width:45px; height:45px; border:1px solid rgba(255,221,164,.65); color:#f0d7a8; display:grid; place-items:center; font:400 19px var(--serif); transform:rotate(6deg); }
+    .date-ribbon { margin:23px 0 0; padding:17px 22px; border:1px solid var(--line); display:flex; justify-content:space-between; align-items:center; gap:14px; background:rgba(255,252,243,.38); }
+    .ribbon-intro { color:var(--muted); font:500 12px var(--serif); white-space:nowrap; }
+    .ribbon-days { display:flex; align-items:center; gap:9px; overflow:auto; scrollbar-width:none; }
+    .ribbon-days::-webkit-scrollbar { display:none; }
+    .ribbon-day { flex:none; min-width:77px; padding:6px 9px; border-left:1px solid var(--line); text-align:center; color:#665b4a; }
+    .ribbon-day b { display:block; font:500 12px var(--serif); }
+    .ribbon-day small { display:block; margin-top:4px; color:#908472; font-size:9px; letter-spacing:.06em; }
+    .section { padding:105px 0 0; }
+    .section-head { display:flex; justify-content:space-between; align-items:flex-end; gap:24px; margin-bottom:32px; }
+    .eyebrow { color:var(--red); font-size:10px; font-weight:700; letter-spacing:.2em; text-transform:uppercase; }
+    .section h2 { margin:10px 0 0; font:500 clamp(30px,3.7vw,43px)/1.3 var(--serif); letter-spacing:.04em; }
+    .section-sub { max-width:350px; margin:0 0 3px; color:var(--muted); font:400 12px/1.8 var(--serif); text-align:right; }
+    .region-bar { display:flex; justify-content:space-between; align-items:center; gap:20px; padding:13px 16px; border-block:1px solid var(--line); }
+    .region-label { color:#847969; font-size:10px; letter-spacing:.12em; }
+    .region-tabs { display:flex; gap:7px; flex-wrap:wrap; }
+    .region-tab { border:1px solid transparent; border-radius:999px; padding:8px 15px; background:transparent; color:#665c4c; font-size:11px; transition:.18s; }
+    .region-tab:hover { border-color:#d8c6a6; }
+    .region-tab.active { border-color:var(--red); background:var(--red); color:#fff2d8; }
+    .festival-layout { display:grid; grid-template-columns:minmax(280px,.82fr) 1.18fr; gap:45px; padding-top:29px; }
+    .day-card { min-height:373px; position:relative; overflow:hidden; padding:32px; color:#f7ebd3; background:linear-gradient(150deg,#9b2821,#741c1b); }
+    .day-card:after { content:"福"; position:absolute; right:10px; bottom:-56px; color:rgba(255,224,170,.065); font:400 220px var(--serif); transform:rotate(-10deg); }
+    .day-card-top { display:flex; align-items:center; justify-content:space-between; position:relative; z-index:1; }
+    .day-lunar { color:#e6c58c; font-size:11px; letter-spacing:.11em; }
+    .day-weekday { color:#deb984; font-size:10px; }
+    .day-card h3 { position:relative; z-index:1; margin:40px 0 13px; font:500 31px/1.4 var(--serif); letter-spacing:.04em; }
+    .day-short { position:relative; z-index:1; max-width:335px; margin:0; color:#eddcbf; font:400 13px/1.9 var(--serif); }
+    .card-rule { position:relative; z-index:1; height:1px; width:100%; margin:25px 0 20px; background:rgba(246,226,190,.24); }
+    .detail-label { display:block; position:relative; z-index:1; margin-bottom:9px; color:#dbb77a; font-size:9px; letter-spacing:.16em; }
+    .day-custom { position:relative; z-index:1; margin:0; max-width:350px; color:#f6ead1; font:400 12px/1.85 var(--serif); }
+    .food-row { position:relative; z-index:1; display:flex; align-items:center; gap:12px; margin-top:21px; }
+    .food-icon { width:31px; height:31px; display:grid; place-items:center; border:1px solid rgba(232,200,142,.55); border-radius:50%; color:#ebcb91; font-size:13px; }
+    .food-copy { color:#efdfc4; font:400 11px/1.6 var(--serif); }
+    .food-copy small { display:block; color:#d8b682; font:500 9px var(--sans); letter-spacing:.1em; }
+    .calendar-side { min-width:0; }
+    .calendar-heading { display:flex; justify-content:space-between; align-items:center; margin:0 0 15px; }
+    .calendar-heading strong { font:500 14px var(--serif); }
+    .calendar-heading span { color:#8a806e; font-size:10px; }
+    .day-grid { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:8px; }
+    .day-button { min-height:91px; padding:10px 6px 9px; border:1px solid var(--line); background:rgba(255,253,247,.45); color:var(--ink); text-align:center; transition:transform .18s,border .18s,background .18s; }
+    .day-button:hover { transform:translateY(-2px); border-color:#b45242; }
+    .day-button.selected { border-color:var(--red); background:#f1ded0; box-shadow:inset 0 -3px var(--red); }
+    .day-button .solar { display:block; color:#8c806d; font-size:9px; }
+    .day-button .lunar { display:block; margin-top:7px; color:var(--red); font:500 11px var(--serif); }
+    .day-button .event { display:block; overflow:hidden; margin-top:5px; color:#534b40; font:400 9px/1.35 var(--serif); text-overflow:ellipsis; white-space:nowrap; }
+    .calendar-foot { display:flex; justify-content:space-between; align-items:center; gap:14px; margin-top:14px; color:#847a68; font-size:10px; }
+    .today-button { border:0; padding:7px 0; color:var(--red); background:transparent; font-size:10px; font-weight:700; }
+    .today-button:hover { text-decoration:underline; }
+    .today-status { text-align:right; }
+    .calendar-note { margin-top:20px; display:flex; align-items:center; gap:11px; color:#7a705e; font:400 11px/1.7 var(--serif); }
+    .calendar-note:before { content:""; width:21px; height:1px; flex:none; background:var(--gold); }
+    .poster-section { position:relative; margin-top:112px; padding:76px 0 83px; overflow:hidden; background:#e9ddc8; }
+    .poster-section:before { content:""; width:350px; height:350px; position:absolute; top:-205px; right:9%; border:1px solid rgba(151,102,55,.18); border-radius:50%; box-shadow:0 0 0 20px rgba(151,102,55,.04),0 0 0 45px rgba(151,102,55,.035); }
+    .poster-layout { display:grid; grid-template-columns:.88fr 1.12fr; align-items:center; gap:70px; }
+    .poster-copy { position:relative; z-index:1; }
+    .poster-copy h2 { max-width:450px; margin:11px 0 15px; font:500 clamp(34px,4.2vw,52px)/1.4 var(--serif); letter-spacing:.04em; }
+    .poster-copy > p { max-width:380px; color:#6f6658; font:400 13px/1.9 var(--serif); }
+    .name-field { display:block; margin-top:32px; color:#716657; font-size:10px; letter-spacing:.1em; }
+    .input-wrap { display:flex; align-items:center; border-bottom:1px solid #a89a81; margin-top:10px; max-width:345px; }
+    .input-wrap input { width:100%; padding:13px 0; border:0; outline:none; color:var(--ink); background:transparent; font:400 16px var(--serif); }
+    .input-wrap input::placeholder { color:#9b907d; }
+    .name-count { flex:none; color:#9d9078; font-size:10px; }
+    .poster-actions { display:flex; align-items:center; gap:13px; flex-wrap:wrap; margin-top:22px; }
+    .download-button { display:flex; align-items:center; gap:9px; border:0; border-radius:999px; padding:14px 21px; color:#fff2dc; background:var(--red); font:500 12px var(--serif); box-shadow:0 7px 18px rgba(111,25,23,.16); transition:transform .18s,background .18s; }
+    .download-button:hover { background:#801d1a; transform:translateY(-2px); }
+    .download-button svg { width:15px; height:15px; }
+    .save-hint { color:#817767; font-size:10px; }
+    .poster-frame { width:min(100%,470px); justify-self:center; position:relative; transform:rotate(1.3deg); filter:drop-shadow(0 16px 18px rgba(67,44,25,.19)); }
+    .poster-frame:before { content:""; position:absolute; inset:-13px; border:1px solid rgba(110,80,48,.22); pointer-events:none; }
+    #posterCanvas { display:block; width:100%; height:auto; }
+    .footer { padding:22px 0 29px; display:flex; justify-content:space-between; gap:20px; color:#827866; font-size:10px; }
+    .footer-mark { color:var(--red); font:500 12px var(--serif); letter-spacing:.1em; }
+    .toast { position:fixed; z-index:10; left:50%; bottom:25px; transform:translate(-50%,20px); opacity:0; pointer-events:none; padding:11px 17px; border-radius:999px; color:#f9ecd4; background:#332b21; font-size:11px; transition:.25s; }
+    .toast.show { opacity:1; transform:translate(-50%,0); }
+    @media (max-width: 940px) {
+      .shell { width:min(100% - 44px,760px); }
+      .hero { grid-template-columns:1fr .8fr; min-height:520px; }
+      .hero-copy { padding-left:40px; }
+      .hero-art { min-height:500px; }
+      .festival-layout { grid-template-columns:.9fr 1.1fr; gap:25px; }
+      .day-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
+      .poster-layout { gap:36px; }
+    }
+    @media (max-width: 680px) {
+      .shell { width:calc(100% - 34px); }
+      .topbar { height:66px; }
+      .brand-caption,.nav,.year-tag { display:none; }
+      .hero { margin-top:14px; min-height:710px; display:block; }
+      .hero-copy { padding:40px 26px 0; }
+      .hero h1 { margin-top:20px; font-size:46px; }
+      .hero-description { max-width:350px; font-size:12px; }
+      .count-wrap { margin-top:23px; }
+      .count { font-size:31px; }
+      .hero-bottom { margin-top:21px; }
+      .hero-art { position:absolute; right:0; bottom:0; left:0; height:310px; min-height:0; opacity:.88; }
+      .art-note { right:22px; top:20px; }
+      .art-stamp { right:26px; bottom:20px; }
+      .date-ribbon { padding:13px 10px; align-items:flex-start; flex-direction:column; gap:10px; }
+      .ribbon-days { width:100%; }
+      .ribbon-day { min-width:71px; }
+      .section { padding-top:76px; }
+      .section-head { display:block; margin-bottom:23px; }
+      .section-sub { margin-top:11px; text-align:left; }
+      .region-bar { align-items:flex-start; flex-direction:column; gap:10px; padding:13px 0; }
+      .region-tabs { gap:4px; }
+      .region-tab { padding:7px 12px; font-size:10px; }
+      .festival-layout { grid-template-columns:1fr; gap:24px; padding-top:20px; }
+      .day-card { min-height:340px; padding:27px; }
+      .day-card h3 { margin-top:30px; }
+      .day-grid { grid-template-columns:repeat(4,minmax(0,1fr)); gap:6px; }
+      .day-button { min-height:82px; padding-inline:3px; }
+      .day-button .event { font-size:8px; }
+      .calendar-foot { align-items:flex-start; }
+      .poster-section { margin-top:78px; padding:58px 0 61px; }
+      .poster-layout { grid-template-columns:1fr; gap:38px; }
+      .poster-copy h2 { font-size:38px; }
+      .poster-frame { width:min(78%,370px); }
+      .footer { flex-direction:column; gap:9px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior:auto; } *,*:before,*:after { transition-duration:.01ms !important; } }
+  </style>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="新岁手记">
+        <span class="brand-seal">羊</span><span class="brand-name" data-i18n="brand">新岁手记</span><span class="brand-caption">A little guide to the new year</span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#customs" data-i18n="navCustoms">年俗日历</a><a href="#poster" data-i18n="navPoster">贺岁海报</a>
+      </nav>
+      <div class="header-actions"><span class="year-tag" data-i18n="yearTag">丁未年 · 羊</span><button class="lang-button" id="langToggle" aria-label="Switch language">EN ↗</button></div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="heroTitle">
+        <div class="hero-copy">
+          <div class="hero-kicker" data-i18n="heroKicker">2027 · 丁未羊年</div>
+          <h1 id="heroTitle" data-i18n="heroTitle">把年过成<br>一首诗</h1>
+          <p class="hero-description" data-i18n="heroDescription">从小年扫尘到元宵赏灯，循着一日一俗的温柔节拍，把新春过得热热闹闹，也过得从从容容。</p>
+          <div class="count-wrap"><div class="count-caption" data-i18n="countCaption">距离正月初一</div><div class="count" id="countdown"><b>00</b><span data-i18n="daysUnit">天</span><b>00</b><span data-i18n="hoursUnit">时</span><b>00</b><span data-i18n="minutesUnit">分</span><b>00</b><span data-i18n="secondsUnit">秒</span></div></div>
+          <div class="hero-bottom"><a class="hero-cta" href="#customs" data-i18n="heroCta">沿着年俗过新年　↓</a><span class="hero-date" data-i18n="heroDate">2027.02.06 — 02.20</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 650 600" preserveAspectRatio="xMidYMid meet">
+            <defs>
+              <radialGradient id="sun" cx="48%" cy="43%"><stop stop-color="#f7dba1"/><stop offset=".78" stop-color="#dfa85e"/><stop offset="1" stop-color="#c57d3c"/></radialGradient>
+              <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#d88c55"/><stop offset="1" stop-color="#8c3428"/></linearGradient>
+              <clipPath id="disc"><circle cx="340" cy="267" r="188"/></clipPath>
+            </defs>
+            <circle cx="340" cy="267" r="207" fill="none" stroke="#e5b975" stroke-opacity=".32" stroke-width="1"/>
+            <circle cx="340" cy="267" r="196" fill="none" stroke="#e5b975" stroke-opacity=".55" stroke-width="1" stroke-dasharray="2 7"/>
+            <circle cx="340" cy="267" r="188" fill="url(#sun)"/>
+            <g clip-path="url(#disc)">
+              <path d="M125 331 Q213 281 310 335 T560 311 V485 H125Z" fill="#c16a3c" opacity=".74"/>
+              <path d="M123 377 Q225 313 312 373 T569 357 V490 H123Z" fill="url(#hill)"/>
+              <path d="M152 418 Q245 354 347 401 Q427 345 537 391 V497 H152Z" fill="#7e3027"/>
+              <g fill="#f3d8a1" opacity=".9">
+                <path d="M169 345q18-16 37 0-20-7-37 0Zm278-34q19-17 39 0-22-8-39 0Zm-36 23q14-13 29 0-16-6-29 0Z"/>
+                <circle cx="229" cy="179" r="2"/><circle cx="476" cy="216" r="2"/><circle cx="234" cy="276" r="1.5"/>
+              </g>
+              <g transform="translate(254 167)" stroke="#79271f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M46 135 Q29 156 34 205 L118 210 Q143 188 136 145Z" fill="#f7e6c1"/>
+                <path d="M54 140 Q25 119 42 90 Q51 73 70 87 Q83 62 103 72 Q126 65 139 87 Q164 99 149 127 Q137 145 115 140Z" fill="#f7e6c1"/>
+                <path d="M47 93 Q17 74 22 52 Q24 43 34 56 Q46 67 55 68 M127 76 Q144 44 163 49 Q173 52 162 63 Q151 74 148 91" fill="none" stroke="#f3d59c" stroke-width="11"/>
+                <path d="M55 113 q-13-17-2-26 12-6 17 8 5-17 17-11 11 8 0 22 18-9 21 4 1 13-15 15 17 5 10 18-8 10-21 1-1 19-14 17-12-2-8-19-13 10-20 0-5-12 11-19Z" fill="#ba462e" stroke="#ba462e" stroke-width="3"/>
+                <circle cx="125" cy="103" r="3" fill="#79271f" stroke="none"/>
+                <path d="M138 122 Q154 129 164 121 L174 128 Q162 142 143 139Z" fill="#f7e6c1"/>
+                <path d="M48 203 l-3 39 M114 208 l5 34" fill="none" stroke-width="8"/>
+                <path d="M36 243h18 M111 243h18" fill="none" stroke="#f3d59c" stroke-width="8"/>
+                <path d="M76 143 q14 10 28 0" fill="none" stroke="#d5a35d" stroke-width="3"/>
+              </g>
+              <path d="M339 228v42l-18 31 38 15-24 34 46 33" fill="none" stroke="#f4dfba" stroke-opacity=".45" stroke-width="2"/>
+            </g>
+            <g fill="none" stroke="#eccb91" stroke-width="1.3" opacity=".85">
+              <path d="M120 228 q18-19 36 0t36 0 M493 152q17-17 34 0t34 0 M486 451q19-19 38 0t38 0"/>
+              <path d="M188 97q12-12 24 0t24 0 M472 359q12-12 24 0t24 0"/>
+            </g>
+            <g stroke="#e8bf7c" fill="none" stroke-width="1.4" opacity=".9">
+              <path d="M560 77v50m-18-32h36m-31-14 27 27m-27 0 27-27"/>
+              <path d="M113 422v38m-14-24h28m-24-10 20 20m-20 0 20-20"/>
+            </g>
+          </svg>
+          <div class="art-note" data-i18n="artNote">山海有福　岁岁安宁</div><div class="art-stamp">丁未</div>
+        </div>
+      </section>
+
+      <div class="date-ribbon" aria-label="春节日期">
+        <div class="ribbon-intro" data-i18n="ribbonIntro">把重要的日子，先收进心里</div>
+        <div class="ribbon-days">
+          <div class="ribbon-day"><b data-i18n="ribbonOne">小年 · 北方</b><small>01.30</small></div>
+          <div class="ribbon-day"><b data-i18n="ribbonTwo">小年 · 南方</b><small>01.31</small></div>
+          <div class="ribbon-day"><b data-i18n="ribbonThree">除夕</b><small>02.05</small></div>
+          <div class="ribbon-day"><b data-i18n="ribbonFour">春节</b><small>02.06</small></div>
+          <div class="ribbon-day"><b data-i18n="ribbonFive">元宵</b><small>02.20</small></div>
+        </div>
+      </div>
+
+      <section class="section" id="customs">
+        <div class="section-head">
+          <div><div class="eyebrow" data-i18n="calendarEyebrow">FESTIVAL ALMANAC · 22 DAYS</div><h2 data-i18n="calendarTitle">顺着日历，把年过圆满</h2></div>
+          <p class="section-sub" data-i18n="calendarSub">从腊月小年一路走到正月十五。选一个日子，看看今天的习俗与一口年味。</p>
+        </div>
+        <div class="region-bar">
+          <span class="region-label" data-i18n="regionLabel">选择你家的年味</span>
+          <div class="region-tabs" role="tablist" aria-label="地区年俗">
+            <button class="region-tab active" data-region="north" role="tab" aria-selected="true" data-i18n="north">北方</button>
+            <button class="region-tab" data-region="jiangnan" role="tab" aria-selected="false" data-i18n="jiangnan">江南</button>
+            <button class="region-tab" data-region="lingnan" role="tab" aria-selected="false" data-i18n="lingnan">岭南</button>
+            <button class="region-tab" data-region="southwest" role="tab" aria-selected="false" data-i18n="southwest">西南</button>
+          </div>
+        </div>
+        <div class="festival-layout">
+          <article class="day-card" aria-live="polite">
+            <div class="day-card-top"><span class="day-lunar" id="detailLunar"></span><span class="day-weekday" id="detailWeekday"></span></div>
+            <h3 id="detailTitle"></h3>
+            <p class="day-short" id="detailIntro"></p>
+            <div class="card-rule"></div>
+            <span class="detail-label" data-i18n="customLabel">今日习俗 · 风土一笔</span>
+            <p class="day-custom" id="detailCustom"></p>
+            <div class="food-row"><span class="food-icon">味</span><div class="food-copy"><small data-i18n="foodLabel">今日年味</small><span id="detailFood"></span></div></div>
+          </article>
+          <div class="calendar-side">
+            <div class="calendar-heading"><strong data-i18n="chooseDay">挑选一个日子</strong><span data-i18n="calendarHint">2027 年 1 月 30 日 — 2 月 20 日</span></div>
+            <div class="day-grid" id="dayGrid" role="list" aria-label="春节每日习俗"></div>
+            <div class="calendar-foot"><button class="today-button" id="todayButton" data-i18n="todayButton">◎　定位今日习俗</button><span class="today-status" id="todayStatus" aria-live="polite"></span></div>
+            <div class="calendar-note" data-i18n="calendarNote">各地习俗因家庭与地域略有不同，挑一项喜欢的，把日子过出自己的滋味。</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="poster-section" id="poster">
+        <div class="shell poster-layout">
+          <div class="poster-copy">
+            <div class="eyebrow" data-i18n="posterEyebrow">A GREETING MADE FOR YOU</div>
+            <h2 data-i18n="posterTitle">把祝福，写上名字</h2>
+            <p data-i18n="posterDescription">写下一个名字，生成一张只属于 2027 羊年的贺岁海报。把好意头，也把新春的热闹送给重要的人。</p>
+            <label class="name-field" for="nameInput" data-i18n="nameLabel">海报上的名字</label>
+            <div class="input-wrap"><input id="nameInput" maxlength="12" autocomplete="name" placeholder="写下姓名" value="知安"><span class="name-count" id="nameCount">2 / 12</span></div>
+            <div class="poster-actions"><button class="download-button" id="downloadPoster"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 2.5v10m0 0 4-4m-4 4-4-4M3.5 13.5v3h13v-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-i18n="downloadButton">下载贺岁海报 PNG</span></button><span class="save-hint" data-i18n="saveHint">高清尺寸 · 适合分享</span></div>
+          </div>
+          <div class="poster-frame"><canvas id="posterCanvas" width="1080" height="1440" aria-label="羊年姓名贺岁海报预览"></canvas></div>
+        </div>
+      </section>
+    </main>
+    <footer class="shell footer"><span class="footer-mark" data-i18n="footerMark">新岁手记　·　丁未羊年</span><span data-i18n="footerText">愿新年有盼，岁岁平安。春节日期依 2027 年农历日历整理。</span></footer>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script>
+    const translations = {
+      zh: {
+        brand:"新岁手记", navCustoms:"年俗日历", navPoster:"贺岁海报", yearTag:"丁未年 · 羊", heroKicker:"2027 · 丁未羊年",
+        heroTitle:"把年过成<br>一首诗", heroDescription:"从小年扫尘到元宵赏灯，循着一日一俗的温柔节拍，把新春过得热热闹闹，也过得从从容容。",
+        countCaption:"距离正月初一", daysUnit:"天", hoursUnit:"时", minutesUnit:"分", secondsUnit:"秒", heroCta:"沿着年俗过新年　↓", heroDate:"2027.02.06 — 02.20",
+        artNote:"山海有福　岁岁安宁", ribbonIntro:"把重要的日子，先收进心里", ribbonOne:"小年 · 北方", ribbonTwo:"小年 · 南方", ribbonThree:"除夕", ribbonFour:"春节", ribbonFive:"元宵",
+        calendarEyebrow:"FESTIVAL ALMANAC · 22 DAYS", calendarTitle:"顺着日历，把年过圆满", calendarSub:"从腊月小年一路走到正月十五。选一个日子，看看今天的习俗与一口年味。",
+        regionLabel:"选择你家的年味", north:"北方", jiangnan:"江南", lingnan:"岭南", southwest:"西南", customLabel:"今日习俗 · 风土一笔", foodLabel:"今日年味",
+        chooseDay:"挑选一个日子", calendarHint:"2027 年 1 月 30 日 — 2 月 20 日", todayButton:"◎　定位今日习俗",
+        calendarNote:"各地习俗因家庭与地域略有不同，挑一项喜欢的，把日子过出自己的滋味。",
+        posterEyebrow:"A GREETING MADE FOR YOU", posterTitle:"把祝福，写上名字", posterDescription:"写下一个名字，生成一张只属于 2027 羊年的贺岁海报。把好意头，也把新春的热闹送给重要的人。",
+        nameLabel:"海报上的名字", namePlaceholder:"写下姓名", downloadButton:"下载贺岁海报 PNG", saveHint:"高清尺寸 · 适合分享", footerMark:"新岁手记　·　丁未羊年",
+        footerText:"愿新年有盼，岁岁平安。春节日期依 2027 年农历日历整理。", customRegion:"{region}人家常会{note}", todayFound:"已经为你定位到今天的年俗。", todayUpcoming:"春节年俗日历还未开始，已为你定位到最近的一天。", todayPast:"今年的年俗日历已结束，停在最后一天看看元宵习俗。",
+        lunarPrefix:"农历", weekday:["星期日","星期一","星期二","星期三","星期四","星期五","星期六"], months:["1月","2月"], posterName:"{name}", posterGreeting:"新年快乐", posterWish:"羊年行好运 · 四季皆欢喜", posterYear:"农历丁未年 · 2027", posterFooter:"平安喜乐　万事顺遂", exported:"海报已保存，去分享新春祝福吧。", emptyName:"先写下海报上的名字。"
+      },
+      en: {
+        brand:"New Year Notes", navCustoms:"Festival calendar", navPoster:"Greeting poster", yearTag:"Ding-wei · Goat", heroKicker:"2027 · YEAR OF THE GOAT",
+        heroTitle:"Make the new year<br>a little poem", heroDescription:"From sweeping away the old to watching lanterns glow, follow a gentle daily rhythm of traditions and make room for warmth, reunion, and delight.",
+        countCaption:"UNTIL LUNAR NEW YEAR", daysUnit:"d", hoursUnit:"h", minutesUnit:"m", secondsUnit:"s", heroCta:"Follow the festive days　↓", heroDate:"FEB 06 — FEB 20, 2027",
+        artNote:"Blessings across mountains and seas", ribbonIntro:"Save these dates for the season", ribbonOne:"Little New Year · North", ribbonTwo:"Little New Year · South", ribbonThree:"New Year's Eve", ribbonFour:"Lunar New Year", ribbonFive:"Lantern Festival",
+        calendarEyebrow:"FESTIVAL ALMANAC · 22 DAYS", calendarTitle:"Follow the calendar into the new year", calendarSub:"From the Little New Year to the Lantern Festival. Choose a day to explore its customs and seasonal flavors.",
+        regionLabel:"Choose a regional tradition", north:"Northern China", jiangnan:"Jiangnan", lingnan:"Lingnan", southwest:"Southwest", customLabel:"TODAY'S CUSTOM · LOCAL NOTES", foodLabel:"SEASONAL FLAVOR",
+        chooseDay:"Choose a day", calendarHint:"JAN 30 — FEB 20, 2027", todayButton:"◎　Find today's custom",
+        calendarNote:"Traditions vary from family to family. Choose a favorite and make it your own.",
+        posterEyebrow:"A GREETING MADE FOR YOU", posterTitle:"Put your name on a blessing", posterDescription:"Add a name to create a one-of-a-kind 2027 Year of the Goat greeting poster. Share a little good fortune with someone you love.",
+        nameLabel:"NAME ON THE POSTER", namePlaceholder:"Enter a name", downloadButton:"Download PNG poster", saveHint:"High resolution · ready to share", footerMark:"NEW YEAR NOTES　·　YEAR OF THE GOAT",
+        footerText:"May the new year bring hope and peace. Dates follow the 2027 lunar calendar.", customRegion:"In {region}, families often {note}.", todayFound:"Today's custom is selected.", todayUpcoming:"The festival calendar has not begun yet. The nearest day is selected.", todayPast:"This year's festival calendar has ended. The Lantern Festival is selected.",
+        lunarPrefix:"Lunar", weekday:["Sunday","Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], months:["Jan","Feb"], posterName:"{name}", posterGreeting:"HAPPY NEW YEAR", posterWish:"Good fortune all year · Joy in every season", posterYear:"LUNAR YEAR OF THE GOAT · 2027", posterFooter:"PEACE · JOY · ALL THINGS WELL", exported:"Your poster is saved and ready to share.", emptyName:"Add a name to your poster first."
+      }
+    };
+
+    const events = [
+      {date:"2027-01-30",lunar:["腊月廿三","Lunar Dec 23"],title:["祭灶纳福","Send off the Kitchen God"],intro:["灶糖甜嘴，送灶王上天，把一年的好日子说给他听。","Offer sweet treats to the Kitchen God and send him heavenward with wishes for the year ahead."],phase:"offer",food:0},
+      {date:"2027-01-31",lunar:["腊月廿四","Lunar Dec 24"],title:["掸尘扫房","Sweep away the old"],intro:["扫去积尘，也扫去旧岁烦忧，让家里亮堂起来。","Sweep away the dust and last year's worries, making room for a bright new beginning."],phase:"prepare",food:1},
+      {date:"2027-02-01",lunar:["腊月廿五","Lunar Dec 25"],title:["推磨做豆腐","Make tofu for the feast"],intro:["磨豆做腐，备一道清鲜的家常味，也盼来年富足。","Grind soybeans into tofu for the family table and a year of plenty."],phase:"prepare",food:2},
+      {date:"2027-02-02",lunar:["腊月廿六","Lunar Dec 26"],title:["割年肉","Prepare the New Year meat"],intro:["备好年肉，炖煮飘香，团圆饭的盼头也有了形状。","Prepare the holiday meat, filling the home with the aromas of the reunion feast."],phase:"market",food:3},
+      {date:"2027-02-03",lunar:["腊月廿七","Lunar Dec 27"],title:["赶集备年货","Shop for the New Year"],intro:["赶一趟热闹的年集，把果子、糖点和好心情带回家。","Visit the bustling holiday market and bring home sweets, fruit, and good cheer."],phase:"market",food:4},
+      {date:"2027-02-04",lunar:["腊月廿八","Lunar Dec 28"],title:["贴花花","Put up festive decorations"],intro:["贴窗花、挂灯笼，红色一点点铺开，年的模样就来了。","Hang paper-cuttings and lanterns. A little red goes a long way toward making a home feel festive."],phase:"decorate",food:5},
+      {date:"2027-02-05",lunar:["腊月廿九 · 除夕","Lunar Dec 29 · New Year's Eve"],title:["围炉守岁","Reunion dinner & staying up"],intro:["全家围坐吃年夜饭，辞旧迎新，在灯火里等候新岁。","Gather for the reunion dinner, say farewell to the old year, and welcome the new beneath warm lights."],phase:"reunion",food:6},
+      {date:"2027-02-06",lunar:["正月初一","Lunar Jan 1"],title:["开门迎岁","Open the door to the new year"],intro:["开门迎喜，穿新衣、拜新年，把第一声祝福送给家人。","Open the door to good fortune, dress in new clothes, and offer the first New Year wishes to family."],phase:"visit",food:7},
+      {date:"2027-02-07",lunar:["正月初二","Lunar Jan 2"],title:["回娘家","Visit the wife's family"],intro:["女儿带着家人回娘家团聚，亲人相见，笑语盈门。","Married daughters return with their families to visit parents and share a reunion meal."],phase:"visit",food:8},
+      {date:"2027-02-08",lunar:["正月初三","Lunar Jan 3"],title:["安睡歇年","Rest and recharge"],intro:["留在家里歇一歇，少些奔走，把热闹过得松弛自在。","Take a slower day at home, rest after the celebrations, and enjoy an unhurried holiday."],phase:"family",food:9},
+      {date:"2027-02-09",lunar:["正月初四","Lunar Jan 4"],title:["迎灶接神","Welcome the household gods"],intro:["备好供品迎接诸神回家，盼新一年家宅平安、衣食丰足。","Welcome the household gods home with offerings and wishes for peace and plenty."],phase:"offer",food:10},
+      {date:"2027-02-10",lunar:["正月初五","Lunar Jan 5"],title:["破五迎财神","Welcome the God of Wealth"],intro:["迎财神、放鞭炮，饺子也叫元宝，寄托新年顺遂的愿望。","Welcome the God of Wealth with firecrackers and dumplings shaped like gold ingots."],phase:"market",food:11},
+      {date:"2027-02-11",lunar:["正月初六","Lunar Jan 6"],title:["开市送穷","Open for business"],intro:["送走旧日的穷困与烦恼，商铺开门，日子重新红火起来。","Send old worries on their way as shops reopen and daily life finds its rhythm again."],phase:"market",food:12},
+      {date:"2027-02-12",lunar:["正月初七 · 人日","Lunar Jan 7 · Birthday of Humankind"],title:["人日祈安康","Celebrate the birthday of humankind"],intro:["正月初七是人的生日，吃七宝羹、戴人胜，祝愿安康。","Celebrate humankind's birthday with seven-herb soup and wishes for health and happiness."],phase:"family",food:13},
+      {date:"2027-02-13",lunar:["正月初八","Lunar Jan 8"],title:["谷日惜五谷","Honor the grains"],intro:["以谷日祈盼丰收，惜粮惜福，也为来年种下一份好愿望。","Honor the grains, treasure each harvest, and wish for abundance in the year ahead."],phase:"offer",food:14},
+      {date:"2027-02-14",lunar:["正月初九","Lunar Jan 9"],title:["天公生","Celebrate the Jade Emperor's birthday"],intro:["敬天祈福，备甜品清茶，感谢天地护佑，祈求风调雨顺。","Offer tea and sweets in gratitude, and pray for peace and favorable weather."],phase:"offer",food:15},
+      {date:"2027-02-15",lunar:["正月初十","Lunar Jan 10"],title:["石头生日","Stone's birthday"],intro:["民间以正月初十为石头生日，抬石、祭石，寄寓安稳丰足。","In some places, people honor stones today with wishes for a steady, prosperous year."],phase:"family",food:16},
+      {date:"2027-02-16",lunar:["正月十一","Lunar Jan 11"],title:["子婿日","A day for sons-in-law"],intro:["岳家宴请女婿，亲家围桌叙话，让新春的团圆再续一席。","Parents invite sons-in-law to dinner, extending the season of family reunions."],phase:"visit",food:17},
+      {date:"2027-02-17",lunar:["正月十二","Lunar Jan 12"],title:["搭灯棚","Prepare the lantern displays"],intro:["扎灯棚、备灯彩，为元宵的灯会和团圆提前添一份期待。","Build lantern frames and prepare decorations for the coming Lantern Festival."],phase:"decorate",food:18},
+      {date:"2027-02-18",lunar:["正月十三","Lunar Jan 13"],title:["上灯试灯","Light the lanterns"],intro:["试点新灯，灯火渐次亮起，元宵佳节的序幕缓缓拉开。","Test the lanterns as the festival lights begin to glow across the neighborhood."],phase:"celebrate",food:19},
+      {date:"2027-02-19",lunar:["正月十四","Lunar Jan 14"],title:["试灯迎元宵","Welcome the Lantern Festival"],intro:["赏花灯、猜灯谜，街巷里的年味在灯影间延续。","Admire lanterns and solve riddles as the festive glow carries through the streets."],phase:"celebrate",food:20},
+      {date:"2027-02-20",lunar:["正月十五 · 元宵","Lunar Jan 15 · Lantern Festival"],title:["赏灯吃元宵","Lantern Festival"],intro:["吃一碗圆圆的元宵或汤圆，赏灯祈愿，为新春画上圆满句点。","Share sweet rice dumplings, admire the lanterns, and close the Spring Festival with a wish."],phase:"celebrate",food:21}
+    ];
+
+    const regions = {
+      north:{zh:"北方",en:"the north"},jiangnan:{zh:"江南",en:"Jiangnan"},lingnan:{zh:"岭南",en:"Lingnan"},southwest:{zh:"西南",en:"the southwest"}
+    };
+    const regionalNotes = {
+      north:{prepare:["扫房掸尘、蒸好面食，讲究干干净净迎新岁。","sweep the home and steam festive breads for a fresh start."],offer:["祭灶时供上灶糖与饺子，盼灶王上天言好事。","offer sweets and dumplings to the Kitchen God for good news."],market:["年集上备齐年货，再买些肉食留给团圆餐桌。","stock up at the holiday market and save a good cut for the reunion table."],decorate:["窗上贴剪纸，门前挂红灯，把喜气迎进家门。","hang red lanterns and paper-cuttings to welcome good fortune."],reunion:["全家一起包饺子、守岁，等新年的钟声响起。","make dumplings together and stay up for the turn of the year."],visit:["初一早起穿新衣拜年，初二再带礼回娘家。","dress up for New Year's visits, then bring gifts to the wife's family."],family:["留些时间给家人，餐桌上少不了热乎乎的面食。","keep the day close to family, with warm wheat-based dishes on the table."],celebrate:["街巷看灯、猜灯谜，节庆夜里热闹又团圆。","enjoy lanterns and riddles in the lively holiday streets."]},
+      jiangnan:{prepare:["掸尘、腌腊味、蒸年糕，家里处处都是温柔的甜香。","dust the home, cure preserved meats, and steam sweet rice cakes."],offer:["以清茶、糕点敬灶，送灶仪式里藏着一份细致心意。","offer tea and delicate cakes to the Kitchen God with care."],market:["去水巷边的市集挑鱼鲜、笋干与酱鸭，备好江南年席。","pick fresh fish, bamboo shoots, and soy-braised duck at the market."],decorate:["门上换新桃符，窗边贴花，桌上摆一盆水仙。","refresh the door charms, cut paper flowers, and set narcissus by the window."],reunion:["一桌本帮菜慢慢上席，鱼与年糕都讨个年年有余。","serve a slow Jiangnan-style reunion meal with fish and rice cake for abundance."],visit:["提一盒糕团走亲访友，甜甜糯糯的好意头一路相随。","bring a box of soft rice cakes when visiting friends and family."],family:["围桌煮一锅暖暖的汤羹，给团圆日子添些清鲜滋味。","share a pot of warming soup for a gentle family day."],celebrate:["沿河赏灯、听一曲评弹，灯影映着水色格外温柔。","walk by the waterways beneath lanterns and listen to local music."]},
+      lingnan:{prepare:["开油镬炸煎堆、蛋散，寓意家中金银满屋。","fry sesame balls and crispy treats for a home full of golden fortune."],offer:["摆上年糕与糖环祭灶，甜甜蜜蜜辞旧迎新。","offer sweet rice cakes and fried rings to the Kitchen God."],market:["逛花市买年桔、桃花，顺手备上盆菜与腊味。","shop for kumquat trees and peach blossoms, then stock up on preserved meats."],decorate:["家中摆年花与年桔，取花开富贵、大吉大利的好兆头。","display festive flowers and kumquat trees for luck and prosperity."],reunion:["围坐分享盆菜与白切鸡，把一家人的喜好都摆上桌。","share poon choi and white-cut chicken around the family table."],visit:["携带柑橘拜年，互道大吉大利，让好彩头一路传开。","bring mandarin oranges on New Year visits and share wishes for good fortune."],family:["慢慢尝一盅老火汤，家人围坐说说新年的心愿。","share a pot of slow-simmered soup and hopes for the year ahead."],celebrate:["逛灯会、看醒狮，锣鼓声里迎来圆圆满满的好彩头。","watch the lantern displays and lion dances in a joyful crowd."]},
+      southwest:{prepare:["扫屋备菜、熏好腊肉香肠，厨房里先飘起年的味道。","clean the home and smoke sausages and bacon for the holiday table."],offer:["敬灶神时摆上甜食，家常仪式里留着质朴的盼望。","offer sweets to the Kitchen God in a simple family ritual."],market:["上街赶场买腊肉、糍粑和新鲜蔬菜，备下一桌丰盛。","shop for cured meats, sticky rice cakes, and fresh vegetables at the market."],decorate:["贴上红春联、挂好灯笼，也给院子添些亮眼的年花。","put up red couplets and lanterns, with festive flowers in the courtyard."],reunion:["一锅腊味与火锅围炉同享，辣香热闹地过团圆年。","gather around hot pot with smoky cured meats for a lively reunion."],visit:["走亲串门带上腊味或糍粑，热热闹闹地互道新年好。","bring cured meats or sticky rice cakes on lively New Year visits."],family:["在家吃一餐热汤热菜，把团圆的滋味留得长一些。","share a warming home-cooked meal and linger with family."],celebrate:["街边看花灯、舞龙舞狮，锣鼓和烟火映亮团圆夜。","watch dragon and lion dances beneath lanterns and fireworks."]}
+    };
+    const foods = {
+      north:[["灶糖、饺子","malt candy, dumplings"],["腊八蒜、炸糕","pickled garlic, fried rice cakes"],["豆腐、白菜","tofu, napa cabbage"],["炖年肉","braised holiday pork"],["糖瓜、炒货","malt candy, roasted nuts"],["馒头、枣花","steamed buns, date rolls"],["饺子、炖鱼","dumplings, braised fish"],["饺子、年糕","dumplings, rice cake"],["手擀面、凉菜","hand-cut noodles, cold dishes"],["饺子、酸菜","dumplings, pickled cabbage"],["烙饼、炒鸡蛋","scallion pancakes, eggs"],["破五饺子","New Year dumplings"],["面条、馄饨","noodles, wontons"],["七宝羹、饺子","seven-herb soup, dumplings"],["八宝饭","eight-treasure rice"],["蜜枣、糖果","honey dates, sweets"],["烙饼、合子","pan-fried pockets"],["合子、春饼","stuffed pancakes"],["面灯、蒸糕","flour lanterns, steamed cakes"],["元宵","sweet rice balls"],["芝麻元宵","sesame rice balls"],["汤圆","tangyuan"]],
+      jiangnan:[["糖年糕","sweet rice cake"],["腌笃鲜","pork and bamboo shoot soup"],["青团、豆腐","green rice cakes, tofu"],["酱鸭、腌肉","soy-braised duck, cured meat"],["熏鱼、酥糖","smoked fish, brittle candy"],["水磨年糕","soft rice cake"],["八宝饭、全鱼","eight-treasure rice, whole fish"],["汤圆、春卷","tangyuan, spring rolls"],["红烧鱼、糕团","braised fish, rice cakes"],["荠菜馄饨","shepherd's purse wontons"],["春卷、酒酿","spring rolls, sweet fermented rice"],["荠菜饺子","shepherd's purse dumplings"],["桂花糖藕","lotus root with osmanthus"],["七宝羹","seven-herb soup"],["八宝饭","eight-treasure rice"],["糖粥、糕点","sweet porridge, pastries"],["藕粉圆子","lotus-root starch dumplings"],["春饼、酒酿","spring pancakes, sweet rice"],["酒酿圆子","rice balls in sweet wine"],["桂花糕","osmanthus cake"],["汤圆","tangyuan"],["鲜肉汤圆","savory pork tangyuan"]],
+      lingnan:[["煎堆、糖环","sesame balls, crispy rings"],["萝卜糕","turnip cake"],["腐竹糖水","sweet tofu-skin soup"],["腊味煲仔饭","clay-pot rice with cured meats"],["油角、蛋散","crispy dumplings, egg twists"],["年糕、煎堆","rice cake, sesame balls"],["盆菜、白切鸡","poon choi, white-cut chicken"],["生菜、蚝豉","lettuce, dried oysters"],["开年饭、烧肉","family feast, roast pork"],["粥、芋头糕","congee, taro cake"],["萝卜糕、糖环","turnip cake, crispy rings"],["笑口枣、饺子","sesame cookies, dumplings"],["生菜包","lettuce wraps"],["七宝羹、鱼生","herb soup, raw fish salad"],["斋菜、莲子羹","Buddha's delight, lotus seed soup"],["寿桃、糖水","longevity buns, sweet soup"],["红豆沙","red bean soup"],["煎堆","sesame balls"],["腊味糯米饭","sticky rice with cured meats"],["糖不甩","peanut-coated rice balls"],["油角、汤圆","crispy dumplings, tangyuan"],["汤圆","tangyuan"]],
+      southwest:[["麻糖、腊肉","sesame candy, cured pork"],["腊肉、酸菜","cured pork, pickled greens"],["豆花、糍粑","tofu pudding, sticky rice cake"],["腊排骨","cured pork ribs"],["花生糖、麻花","peanut brittle, fried dough twists"],["甜酒、糍粑","sweet rice wine, sticky rice cake"],["腊味火锅","hot pot with cured meats"],["汤圆、叶儿粑","tangyuan, leaf-wrapped rice cakes"],["烧白、甜烧白","steamed pork, sweet pork"],["酸汤、米粉","sour soup, rice noodles"],["糍粑、酥肉","sticky rice cake, crispy pork"],["腊肉饺子","dumplings with cured pork"],["凉糕、凉虾","chilled rice pudding, rice jelly"],["七宝羹、米糕","seven-herb soup, rice cake"],["腊八粥","Laba rice porridge"],["甜酒汤圆","tangyuan in sweet rice wine"],["红糖糍粑","sticky rice with brown sugar"],["腊肉炒饭","fried rice with cured pork"],["蒸糯米饭","steamed sticky rice"],["三大炮","glutinous rice balls"],["汤圆","tangyuan"],["醪糟汤圆","tangyuan in fermented rice soup"]]
+    };
+
+    let lang = "zh";
+    let region = "north";
+    let selectedIndex = 0;
+    const $ = (selector) => document.querySelector(selector);
+    const dateAt = (index) => new Date(`${events[index].date}T12:00:00`);
+    const pad = (num) => String(num).padStart(2,"0");
+
+    function setLanguage(next) {
+      lang = next;
+      document.documentElement.lang = lang === "zh" ? "zh-CN" : "en";
+      document.querySelectorAll("[data-i18n]").forEach((el) => {
+        const value = translations[lang][el.dataset.i18n];
+        if (value !== undefined) el.innerHTML = value;
+      });
+      $("#langToggle").textContent = lang === "zh" ? "EN ↗" : "中文 ↗";
+      $("#nameInput").placeholder = translations[lang].namePlaceholder;
+      renderCalendar();
+      renderDetails();
+      drawPoster();
+      locateToday(false);
+    }
+
+    function renderCalendar() {
+      const grid = $("#dayGrid");
+      grid.innerHTML = "";
+      events.forEach((event,index) => {
+        const date = dateAt(index);
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = `day-button${index === selectedIndex ? " selected" : ""}`;
+        button.setAttribute("role","listitem");
+        button.setAttribute("aria-pressed",String(index === selectedIndex));
+        button.setAttribute("aria-label",`${event.title[lang === "zh" ? 0 : 1]}, ${event.date}`);
+        const solar = lang === "zh" ? `${date.getMonth()+1}.${pad(date.getDate())}` : `${translations.en.months[date.getMonth()]} ${date.getDate()}`;
+        const lunar = lang === "zh" ? event.lunar[0].replace("正月","").replace("腊月","") : event.lunar[1].replace("Lunar ","");
+        button.innerHTML = `<span class="solar">${solar}</span><span class="lunar">${lunar}</span><span class="event">${event.title[lang === "zh" ? 0 : 1]}</span>`;
+        button.addEventListener("click",() => { selectedIndex = index; renderCalendar(); renderDetails(); });
+        grid.append(button);
+      });
+    }
+
+    function renderDetails() {
+      const event = events[selectedIndex];
+      const date = dateAt(selectedIndex);
+      const localeIndex = lang === "zh" ? 0 : 1;
+      const custom = regionalNotes[region][event.phase][localeIndex];
+      const regionName = regions[region][lang];
+      $("#detailLunar").textContent = `${event.lunar[localeIndex]}　·　${lang === "zh" ? date.getMonth()+1+"月"+date.getDate()+"日" : `${translations.en.months[date.getMonth()]} ${date.getDate()}`}`;
+      $("#detailWeekday").textContent = translations[lang].weekday[date.getDay()];
+      $("#detailTitle").textContent = event.title[localeIndex];
+      $("#detailIntro").textContent = event.intro[localeIndex];
+      $("#detailCustom").textContent = translations[lang].customRegion.replace("{region}",regionName).replace("{note}",custom.replace(/[。.]$/,""));
+      $("#detailFood").textContent = foods[region][event.food][localeIndex];
+    }
+
+    function locateToday(showToast=true) {
+      const today = new Date();
+      const dateString = `${today.getFullYear()}-${pad(today.getMonth()+1)}-${pad(today.getDate())}`;
+      let index = events.findIndex((event) => event.date === dateString);
+      let status = "todayFound";
+      if (index < 0) {
+        if (dateString < events[0].date) { index = 0; status = "todayUpcoming"; }
+        else { index = events.length - 1; status = "todayPast"; }
+      }
+      selectedIndex = index;
+      renderCalendar();
+      renderDetails();
+      $("#todayStatus").textContent = translations[lang][status];
+      if (showToast && status === "todayFound") showMessage(translations[lang].todayFound);
+      const selected = $("#dayGrid .selected");
+      selected?.scrollIntoView({block:"nearest",inline:"nearest",behavior:"smooth"});
+    }
+
+    function updateCountdown() {
+      const target = new Date("2027-02-06T00:00:00");
+      let distance = Math.max(0,target.getTime()-Date.now());
+      const days = Math.floor(distance/86400000); distance -= days*86400000;
+      const hours = Math.floor(distance/3600000); distance -= hours*3600000;
+      const minutes = Math.floor(distance/60000); distance -= minutes*60000;
+      const seconds = Math.floor(distance/1000);
+      const units = translations[lang];
+      $("#countdown").innerHTML = `<b>${pad(days)}</b><span>${units.daysUnit}</span><b>${pad(hours)}</b><span>${units.hoursUnit}</span><b>${pad(minutes)}</b><span>${units.minutesUnit}</span><b>${pad(seconds)}</b><span>${units.secondsUnit}</span>`;
+    }
+
+    function roundRect(ctx,x,y,w,h,r,fill,stroke) {
+      ctx.beginPath(); ctx.roundRect(x,y,w,h,r);
+      if (fill) { ctx.fillStyle=fill; ctx.fill(); }
+      if (stroke) { ctx.strokeStyle=stroke; ctx.stroke(); }
+    }
+    function drawPoster() {
+      const canvas = $("#posterCanvas");
+      const ctx = canvas.getContext("2d");
+      const w=canvas.width,h=canvas.height;
+      const bg=ctx.createLinearGradient(0,0,w,h); bg.addColorStop(0,"#a82b22"); bg.addColorStop(.57,"#871e1b"); bg.addColorStop(1,"#6c1d1c");
+      ctx.fillStyle=bg; ctx.fillRect(0,0,w,h);
+      for(let i=0;i<1500;i++) { const x=(i*173)%w, y=(i*317)%h; ctx.fillStyle=`rgba(255,223,169,${(i%5+1)*.012})`; ctx.fillRect(x,y,2,2); }
+      roundRect(ctx,33,33,w-66,h-66,5,null,"rgba(237,199,131,.77)");
+      roundRect(ctx,47,47,w-94,h-94,4,null,"rgba(237,199,131,.3)");
+      const cx=w/2;
+      ctx.textAlign="center"; ctx.textBaseline="middle";
+      ctx.fillStyle="#f0d29c"; ctx.font="500 24px 'Noto Serif SC', 'Songti SC', serif"; ctx.letterSpacing="5px";
+      ctx.fillText(translations[lang].posterYear,cx,126);
+      ctx.strokeStyle="rgba(239,204,145,.65)"; ctx.lineWidth=1;
+      ctx.beginPath();ctx.moveTo(283,166);ctx.lineTo(797,166);ctx.stroke();
+      ctx.beginPath();ctx.arc(cx,166,4,0,Math.PI*2);ctx.fillStyle="#efd09a";ctx.fill();
+      ctx.beginPath();ctx.arc(cx,355,180,0,Math.PI*2);ctx.fillStyle="rgba(245,212,155,.09)";ctx.fill();ctx.strokeStyle="rgba(239,204,145,.52)";ctx.lineWidth=2;ctx.stroke();
+      ctx.beginPath();ctx.arc(cx,355,163,0,Math.PI*2);ctx.setLineDash([3,10]);ctx.strokeStyle="rgba(239,204,145,.54)";ctx.stroke();ctx.setLineDash([]);
+      drawPosterGoat(ctx,cx,356);
+      ctx.fillStyle="#f7e7c7"; ctx.font="600 78px 'Noto Serif SC', 'Songti SC', serif"; ctx.letterSpacing="8px";
+      const entered=$("#nameInput").value.trim();
+      const name=entered || (lang === "zh" ? "知安" : "Your Name");
+      ctx.fillText(name,cx,632);
+      ctx.strokeStyle="#d4ab66";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(cx-105,695);ctx.lineTo(cx+105,695);ctx.stroke();
+      ctx.fillStyle="#edcb8e";ctx.font="600 66px 'Noto Serif SC', 'Songti SC', serif";ctx.letterSpacing="4px";
+      ctx.fillText(translations[lang].posterGreeting,cx,810);
+      ctx.fillStyle="#f1dfbf";ctx.font="400 27px 'Noto Serif SC', 'Songti SC', serif";ctx.letterSpacing="3px";
+      ctx.fillText(translations[lang].posterWish,cx,885);
+      drawPosterCloud(ctx,110,1025,1);drawPosterCloud(ctx,860,1025,-1);
+      ctx.strokeStyle="rgba(239,204,145,.55)";ctx.beginPath();ctx.moveTo(315,1040);ctx.lineTo(765,1040);ctx.stroke();
+      ctx.fillStyle="#f1d39c";ctx.font="400 22px 'Noto Serif SC', 'Songti SC', serif";ctx.letterSpacing="5px";
+      ctx.fillText(translations[lang].posterFooter,cx,1103);
+      ctx.beginPath();ctx.arc(cx,1240,41,0,Math.PI*2);ctx.strokeStyle="#eac583";ctx.lineWidth=2;ctx.stroke();
+      ctx.fillStyle="#f1d39c";ctx.font="500 27px 'Noto Serif SC', 'Songti SC', serif";ctx.letterSpacing="1px";ctx.fillText("羊",cx,1241);
+      ctx.fillStyle="rgba(244,218,172,.75)";ctx.font="400 17px 'Noto Serif SC', 'Songti SC', serif";ctx.letterSpacing="3px";ctx.fillText("新岁手记　·　2027",cx,1321);
+    }
+    function drawPosterGoat(ctx,cx,cy) {
+      ctx.save();ctx.translate(cx-2,cy-8);ctx.lineJoin="round";ctx.lineCap="round";
+      ctx.fillStyle="#f1d7a4";ctx.strokeStyle="#f1d7a4";ctx.lineWidth=7;
+      ctx.beginPath();ctx.moveTo(-76,31);ctx.bezierCurveTo(-90,-4,-61,-57,-23,-51);ctx.bezierCurveTo(-4,-86,43,-77,54,-43);ctx.bezierCurveTo(92,-29,102,12,77,42);ctx.lineTo(67,79);ctx.lineTo(-50,79);ctx.closePath();ctx.fill();
+      ctx.beginPath();ctx.moveTo(45,-39);ctx.bezierCurveTo(53,-84,83,-98,103,-86);ctx.bezierCurveTo(86,-78,77,-62,78,-41);ctx.moveTo(-48,-46);ctx.bezierCurveTo(-63,-91,-94,-98,-109,-81);ctx.bezierCurveTo(-90,-77,-82,-61,-79,-39);ctx.stroke();
+      ctx.fillStyle="#a72b23";ctx.beginPath();ctx.arc(-22,-23,25,0,Math.PI*2);ctx.fill();ctx.beginPath();ctx.arc(-5,-39,20,0,Math.PI*2);ctx.fill();ctx.beginPath();ctx.arc(13,-22,24,0,Math.PI*2);ctx.fill();ctx.beginPath();ctx.arc(5,2,22,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle="#84241f";ctx.beginPath();ctx.arc(45,-22,4,0,Math.PI*2);ctx.fill();
+      ctx.fillStyle="#f1d7a4";ctx.beginPath();ctx.moveTo(75,-10);ctx.quadraticCurveTo(116,-5,121,-18);ctx.quadraticCurveTo(112,11,77,14);ctx.fill();
+      ctx.strokeStyle="#d1a35e";ctx.lineWidth=7;ctx.beginPath();ctx.moveTo(-43,72);ctx.lineTo(-48,111);ctx.moveTo(40,72);ctx.lineTo(46,111);ctx.stroke();
+      ctx.strokeStyle="#f1d7a4";ctx.lineWidth=9;ctx.beginPath();ctx.moveTo(-60,112);ctx.lineTo(-34,112);ctx.moveTo(34,112);ctx.lineTo(60,112);ctx.stroke();
+      ctx.restore();
+    }
+    function drawPosterCloud(ctx,x,y,flip) {
+      ctx.save();ctx.translate(x,y);ctx.scale(flip,1);ctx.strokeStyle="rgba(238,201,139,.8)";ctx.lineWidth=2;ctx.beginPath();ctx.moveTo(0,0);ctx.bezierCurveTo(14,-17,29,-17,43,0);ctx.bezierCurveTo(57,17,72,17,86,0);ctx.stroke();ctx.restore();
+    }
+    let toastTimer;
+    function showMessage(message) {
+      const toast=$("#toast");toast.textContent=message;toast.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(()=>toast.classList.remove("show"),2600);
+    }
+
+    document.querySelectorAll(".region-tab").forEach((tab)=>tab.addEventListener("click",()=>{
+      region=tab.dataset.region;
+      document.querySelectorAll(".region-tab").forEach((item)=>{item.classList.toggle("active",item===tab);item.setAttribute("aria-selected",String(item===tab));});
+      renderDetails();
+    }));
+    $("#langToggle").addEventListener("click",()=>setLanguage(lang === "zh" ? "en" : "zh"));
+    $("#todayButton").addEventListener("click",()=>locateToday(true));
+    $("#nameInput").addEventListener("input",()=>{
+      const value=$("#nameInput").value;
+      $("#nameCount").textContent=`${value.length} / 12`;
+      drawPoster();
+    });
+    $("#downloadPoster").addEventListener("click",()=>{
+      if(!$("#nameInput").value.trim()) { showMessage(translations[lang].emptyName); $("#nameInput").focus(); return; }
+      const link=document.createElement("a");
+      link.download=lang === "zh" ? "2027羊年贺岁海报.png" : "2027-Year-of-the-Goat.png";
+      link.href=$("#posterCanvas").toDataURL("image/png");link.click();showMessage(translations[lang].exported);
+    });
+
+    function initialIndex() {
+      const today=new Date();
+      const key=`${today.getFullYear()}-${pad(today.getMonth()+1)}-${pad(today.getDate())}`;
+      const exact=events.findIndex((event)=>event.date===key);
+      if(exact>=0)return exact;
+      const upcoming=events.findIndex((event)=>event.date>key);
+      return upcoming>=0?upcoming:events.length-1;
+    }
+    selectedIndex=initialIndex();
+    renderCalendar();renderDetails();drawPoster();updateCountdown();setInterval(updateCountdown,1000);
+    const now=new Date();
+    if(now.toISOString().slice(0,10) >= events[0].date && now.toISOString().slice(0,10) <= events[events.length-1].date) locateToday(false);
+  </script>
+</body>
+</html>
